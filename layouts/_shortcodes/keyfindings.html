@@ -1,4 +1,4 @@
-{{- with .Params.keyFindings }}
+{{- with .Page.Params.keyFindings }}
 <section class="keyfindings">
   <div class="box-title">Key findings</div>
   <ul>{{ range . }}<li>{{ . | markdownify }}</li>{{ end }}</ul>

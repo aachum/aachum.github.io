@@ -34,6 +34,8 @@ I have been tracking OffLoader since December 2025. Until July 2026 I uploaded s
 On 3 November, Microsoft published [a post on this same campaign](https://www.microsoft.com/en-us/security/blog/2026/11/03/fake-download-campaign-uses-trojanized-installers-deliver-monetization-payloads/). It covers the trojanized installers and the "monetization payloads" (proxyware, BOINC, adware), but it never mentions stealers. Funnily enough, several of the hashes they list are SunWukong's stealers, so this is the other half of the story.
 
 
+{{< keyfindings >}}
+
 ## OffLoader in 60 seconds
 
 OffLoader is a pay-per-install (PPI) service that lives on cracked software sites and torrents. You download "FabFilter Total Bundle (cracked)", you get an NSIS or Inno Setup installer, and that installer asks OffLoader's servers (always behind Cloudflare) what it should install today. The answer is a list of "offers", and every advertiser pays per unique install. It's pretty similar to a regular bundleware installer except there are no optional offers, you're forced to install everything without receiving the desired software. The name comes from Kaspersky and fits well: it pretends to be an offer-based bundleware installer, but it loads malware behind the scenes.
@@ -190,7 +192,9 @@ Highlights below. The full lists are in three CSV files and a STIX 2.1 bundle in
 
 - Factory-v3 imphash `d42595b695fc008ef2c56aabd8efd68e`
 
-**Full lists:** {{< file "iocs/sunwukong/sunwukong_network_iocs.csv" >}} (272 network IOCs with type, family, first and last seen, and confidence) and {{< file "iocs/sunwukong/sunwukong_payloads.csv" >}} (303 payload hashes with first seen, family and source), plus {{< file "iocs/sunwukong/sunwukong_second_stages.csv" >}} (each second-stage download URL with the stream payload that fetched it). The same data is in {{< file "iocs/sunwukong/sunwukong.stix2.json" >}}, a STIX 2.1 bundle ready to import into MISP, OpenCTI or any TIP, with SunWukong as an intrusion set, each family as malware and every indicator linked to them with its confidence. All Remus C2s in them are shared Remus infrastructure: their confidence only says they were seen in the stream, not that they belong to SunWukong or to one team.
+{{< downloads >}}
+
+The CSVs hold 272 network IOCs (with type, family, first and last seen, and confidence), 303 payload hashes, and every second-stage download URL with the payload that fetched it. The STIX 2.1 bundle has the same data, ready to import into MISP, OpenCTI or any TIP, with SunWukong as an intrusion set, each family as malware and every indicator linked to them with its confidence. All Remus C2s in them are shared Remus infrastructure: their confidence only says they were seen in the stream, not that they belong to SunWukong or to one team.
 
 {{< callout title="Transparency note" >}}The research, findings and conclusions are my own. AI assisted with parsing and analysing the data and results of the earlier investigation, drafting and editing parts of the text under my direction, and making the diagrams, charts and other graphics. The article was written and published on 12 December 2026. The data stops on 10 November 2026, so the dates and figures reflect that cut-off.{{< /callout >}}
 

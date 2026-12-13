@@ -114,3 +114,7 @@ a { color: var(--accent); }
 .entry-cover img { border-radius: var(--radius); border: 1px solid var(--border); }
 .keyfindings { margin-bottom: 32px; }
 .toc { margin-bottom: 44px; }
+.post-content .keyfindings ul, .post-content .downloads ul { margin: 0; }
+.post-content .keyfindings li { margin: 6px 0; }
+.post-content .downloads a { text-decoration: none; }
+.post-content .downloads a:hover { text-decoration: underline; }
