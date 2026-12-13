@@ -116,7 +116,7 @@ Some stealers in the stream download a second payload once they are in. To see w
 
 **Other stealers.** Other builds of Remus, ACRStealer and Stealc, among them two Stealc builds packed with AsgardProtector (C2 `31.77.228.40`).
 
-**CountLoader.** An initial access loader with PowerShell, .NET and JScript versions that [Silent Push](https://www.silentpush.com/blog/countloader/) linked to ransomware intrusions. Nine Remus builds downloaded it in August. In May, a Remus build downloaded an ACRStealer that then downloaded CountLoader.
+**CountLoader.** An initial access loader with PowerShell, .NET and JScript versions that [Silent Push](https://www.silentpush.com/blog/countloader/) linked to ransomware intrusions. Nine Remus builds downloaded it in August, with C2 `titanwall[.]vg`. In May, a Remus build downloaded an ACRStealer that then downloaded CountLoader with C2 `snconor[.]vg`.
 
 **PavinLoader.** A .NET loader with several stages that Malwarebytes has seen in ClickFix pages, fake software downloads and malicious Ren'Py games. It usually comes as an MSI or Inno Setup installer, or as a batch script, that runs a renamed copy of MSBuild on a trojanized DLL. It gets its C2 domain from a smart contract on BNB Smart Chain (EtherHiding) and loads the final payload in memory. In the stream, Remus builds downloaded it as an MSI in August, and a Lumma build as a CMD script in May.
 
