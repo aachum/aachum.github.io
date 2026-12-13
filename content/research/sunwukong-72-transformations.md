@@ -100,29 +100,19 @@ Some stealers in the stream download a second payload once they are in. To see w
 
 {{< chart src="/images/sunwukong/second-stages.png" alt="Second stages fetched by stream payloads" caption="Second stages fetched by stream payloads, matched by download URL in Triage and VirusTotal traffic." >}}
 
-| Second stage | Payloads | Downloaded by | Months (2026) | Hosting or C2 |
-|---|---|---|---|---|
-| ZigClipper | 40 | Remus 19, Vorishka 8, ACRStealer 7, WARDEN 3, Stealc 3 | Jan–Sep | Compromised WordPress sites, throwaway domains, bare IPs, MediaFire |
-| Miners | 20 | WARDEN (almost all) | Sep–Nov | NiceNIC domains behind Cloudflare |
-| Other stealers | 11 | Remus, Stealc, ACRStealer, droppers | Mar–Aug | Compromised sites, Cloudflare R2, Dropbox |
-| CountLoader | 10 | Remus | May, Aug | C2 `titanwall[.]vg`, `snconor[.]vg` |
-| PavinLoader | 7 | Remus 6, Lumma 1 | May, Aug | `funneldiy[.]com`, `practisingcertificateprotection[.]com`, `moneysuka[.]pw` |
-| GhostSocks | 2 | Lumma | Jan | `radiosanducito[.]uy` |
-| Other | 20 | Mostly Stealc | Apr–Nov | Dropbox, compromised sites, bare IPs |
+**ZigClipper/AnimateClipper.** A clipper written in Zig, served from 24 different URLs on compromised WordPress sites, throwaway domains, bare IPs and MediaFire, and often named after crypto projects. Remus, Vorishka and ACRStealer downloaded it most, between January and September.
 
-**ZigClipper/AnimateClipper.** A clipper written in Zig, served from 24 different URLs and often named after crypto projects.
+**Miners.** At least half are CorvusMiner, which gets its config from Pastebin or GitHub and reports to a panel through the endpoint `/api/miners/submit`. Their domains are registered through NiceNIC, sit behind Cloudflare and impersonate brands: `filezilla[.]cc`, `cloudflare[.]gd`, `cartkee[.]cc`. Almost all of them were downloaded by WARDEN builds between September and November.
 
-**Miners.** At least half are CorvusMiner, which gets its config from Pastebin or GitHub and reports to a panel through the endpoint `/api/miners/submit`. Their domains impersonate brands: `filezilla[.]cc`, `cloudflare[.]gd`, `cartkee[.]cc`.
-
-**Other stealers.** Other builds of Remus, ACRStealer and Stealc, among them two Stealc builds packed with AsgardProtector (C2 `31.77.228.40`).
+**Other stealers.** Other builds of Remus, ACRStealer and Stealc, hosted on compromised sites, Cloudflare R2 and Dropbox between March and August. Two of them are Stealc packed with AsgardProtector (C2 `31.77.228.40`).
 
 **CountLoader.** An initial access loader with PowerShell, .NET and JScript versions that [Silent Push](https://www.silentpush.com/blog/countloader/) linked to ransomware intrusions. Nine Remus builds downloaded it in August, with C2 `titanwall[.]vg`. In May, a Remus build downloaded an ACRStealer that then downloaded CountLoader with C2 `snconor[.]vg`.
 
-**PavinLoader.** A .NET loader with several stages that Malwarebytes has seen in ClickFix pages, fake software downloads and malicious Ren'Py games. It usually comes as an MSI or Inno Setup installer, or as a batch script, that runs a renamed copy of MSBuild on a trojanized DLL. It gets its C2 domain from a smart contract on BNB Smart Chain (EtherHiding) and loads the final payload in memory. In the stream, Remus builds downloaded it as an MSI in August, and a Lumma build as a CMD script in May.
+**PavinLoader.** A .NET loader with several stages that Malwarebytes has seen in ClickFix pages, fake software downloads and malicious Ren'Py games. It usually comes as an MSI or Inno Setup installer, or as a batch script, that runs a renamed copy of MSBuild on a trojanized DLL. It gets its C2 domain from a smart contract on BNB Smart Chain (EtherHiding) and loads the final payload in memory. In the stream, Remus builds downloaded it as an MSI in August from `funneldiy[.]com` and `practisingcertificateprotection[.]com`, and a Lumma build as a CMD script in May from `moneysuka[.]pw`.
 
-**GhostSocks.** Malware that turns infected machines into SOCKS5 proxies that are then rented out. It often came after Lumma because Lumma panels added it as an optional paid module ([announced in February 2024](https://x.com/g0njxa/status/1754630820650696875)), so when a panel drops GhostSocks, it's the panel's own. Here it only shows up in January, from `radiosanducito[.]uy`, the same compromised site that served ZigClipper months later.
+**GhostSocks.** Malware that turns infected machines into SOCKS5 proxies that are then rented out. It often came after Lumma because Lumma panels added it as an optional paid module ([announced in February 2024](https://x.com/g0njxa/status/1754630820650696875)), so when a panel drops GhostSocks, it's the panel's own. Here it only shows up in January: two Lumma builds downloaded it from `radiosanducito[.]uy`, the same compromised site that served ZigClipper months later.
 
-**Other.** Generic droppers and downloads I couldn't tie to a family. Thirteen came from Dropbox, named after Visual C++ runtime files or with generic names. The rest are one-off downloads from compromised sites and bare IPs.
+**Other.** Generic droppers and downloads I couldn't tie to a family, mostly from Stealc builds between August and November. Thirteen came from Dropbox, named after Visual C++ runtime files or with generic names. The rest are one-off downloads from compromised sites and bare IPs.
 
 Every download URL, with the payload that fetched it, is in {{< file "iocs/sunwukong/sunwukong_second_stages.csv" >}}.
 
