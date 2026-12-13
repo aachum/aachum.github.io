@@ -5,6 +5,7 @@ summary: "Technical analysis of the REMUS infostealer: C2 protocol reconstructed
 date: 2026-03-27
 author: "Izan Pérez Perpén (aachum)"
 reportType: "Malware Analysis Report"
+draft: true
 tlp: "clear"
 tags: [remus, infostealer, reverse-engineering, etherhiding, lumma]
 ---

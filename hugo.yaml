@@ -27,7 +27,7 @@ params:
   env: production
   description: "Threat intelligence and malware research by Izan Pérez Perpén (aachum)."
   author: "Izan Pérez Perpén (aachum)"
-  defaultTheme: light
+  defaultTheme: dark
   disableThemeToggle: true
   ShowReadingTime: true
   ShowPostNavLinks: true
