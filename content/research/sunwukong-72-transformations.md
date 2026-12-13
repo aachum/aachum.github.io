@@ -96,7 +96,7 @@ SunWukong appears to be, based on my observations, a worker that brings OffLoade
 
 ## Second stages
 
-Some stealers in the stream download a second payload once they are in. To see what, I pulled every download URL the 303 stream payloads contacted in Triage and VirusTotal, and identified what was behind each one from my own uploads of the dropped files, URLhaus and MalwareBazaar. For CountLoader, which uses no URL paths, any contact with its domain counts. 105 payloads fetched something.
+Some stealers in the stream download a second payload once they are in. To see what, I pulled every download URL the 303 stream payloads contacted in Triage and VirusTotal, and identified what was behind each one from my own uploads of the dropped files, URLhaus and MalwareBazaar. 105 payloads fetched something.
 
 {{< chart src="/images/sunwukong/second-stages.png" alt="Second stages fetched by stream payloads" caption="Second stages fetched by stream payloads, matched by download URL in Triage and VirusTotal traffic." >}}
 
