@@ -2,7 +2,7 @@
 title: "SunWukong and the 72 Transformations"
 description: "Eleven months of stealers delivered through the OffLoader pay-per-install network by a single offer: who SunWukong is, what it delivered and where it likely comes from."
 summary: "Eleven months of stealers delivered through the OffLoader pay-per-install network by a single offer: who SunWukong is, what it delivered and where it likely comes from."
-date: 2026-12-13
+date: 2026-12-12
 draft: false
 dataCutoff: 2026-11-10
 author: "Izan Pérez Perpén (aachum)"
@@ -22,7 +22,7 @@ downloads:
   - {name: "Full bundle", file: "/iocs/sunwukong/sunwukong.stix2.json", fmt: "STIX 2.1"}
 ---
 
-{{< callout title="Transparency note" >}}The research, findings and conclusions are my own. AI assisted with parsing and analysing the data and results of the earlier investigation, drafting and editing parts of the text under my direction, and making the diagrams, charts and other graphics. The article was written before 11 November 2026, so its dates and figures reflect that point in time, not the publication date.{{< /callout >}}
+{{< callout title="Transparency note" >}}The research, findings and conclusions are my own. AI assisted with parsing and analysing the data and results of the earlier investigation, drafting and editing parts of the text under my direction, and making the diagrams, charts and other graphics. The article was written and published on 12 December 2026. The data stops on 10 November 2026, so the dates and figures reflect that cut-off.{{< /callout >}}
 
 In *Journey to the West*, Sun Wukong, the Monkey King, knows 72 transformations. He turns himself into a tree, a bird, a temple or a fly, among other transformations, but he always gives himself away somehow (usually his tail). The actor this post talks about does the same: over eleven months it has delivered Lumma, ACRStealer, Remus, Vorishka, Stealc and WARDEN, and it never managed to hide its tail. I managed to easily track it because of the same delivery method being used every single time, the same kind of throwaway domains and the same filenames sticking out of every OffLoader install.
 

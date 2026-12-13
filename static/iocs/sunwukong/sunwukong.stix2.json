@@ -1,6 +1,6 @@
 {
     "type": "bundle",
-    "id": "bundle--d0d088f9-ed55-43b2-8341-61e2cb4051b1",
+    "id": "bundle--b1b8fa36-c0ae-4811-99b6-08ea674d9827",
     "objects": [
         {
             "type": "identity",
@@ -28684,7 +28684,7 @@
                 "malware",
                 "indicator"
             ],
-            "published": "2026-11-10T00:00:00Z",
+            "published": "2026-12-12T00:00:00Z",
             "object_marking_refs": [
                 "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
             ],
