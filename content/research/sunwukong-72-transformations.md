@@ -8,6 +8,7 @@ dataCutoff: 2026-11-10
 author: "Izan Pérez Perpén (aachum)"
 reportType: "Threat Intelligence Report"
 tlp: "clear"
+images: ["images/sunwukong/card.png"]
 tags: [sunwukong, offloader, ppi, infostealer, remus, warden, stealc, acrstealer, lumma, vorishka]
 keyFindings:
   - "SunWukong is a small actor that buys OffLoader installs and uses them to push stealers for a rotating pool of traffer teams."
