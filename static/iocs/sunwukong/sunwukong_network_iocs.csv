@@ -1,0 +1,273 @@
+Type,IOC,Family,First seen,Last seen,Confidence
+Delivery,selectiveupload[.]com,-,2025-12-23,2026-01-29,High
+Delivery,sunwukongs[.]com,-,2026-01-29,2026-02-07,High
+Delivery,plasteredplayn[.]com,-,2026-02-22,2026-07-04,High
+Delivery,saudakaccha[.]com,-,2026-07-04,2026-07-24,High
+Delivery,trueinggrik[.]com,-,2026-07-26,2026-08-12,High
+Delivery,uploadloop[.]com,-,2026-07-26,2026-08-12,High
+Delivery,tattinamecheap[.]com,-,2026-08-13,2026-08-28,High
+Delivery,startvsgame[.]com,-,2026-09-03,2026-09-14,High
+Delivery,fastsrunners[.]com,-,2026-09-18,2026-09-27,High
+Delivery,oldisgoldgameis[.]com,-,2026-10-01,2026-10-17,High
+Delivery,firstalwayshere[.]com,-,2026-10-13,2026-11-08,High
+Delivery,coinworknew[.]com,-,2026-11-09,2026-11-09,High
+C2,160.20.109.5,"Stealc (botnet ""test"")",-,-,High
+C2,193.148.56.150,"Stealc (botnet ""default"")",-,-,High
+C2,217.156.122.82,"Stealc build TEST1 outside OffLoader that dropped the filezilla[.]cc miners (loosely related, not SunWukong)",-,-,Low (not SunWukong)
+C2,celebration-internet[.]cc,ZigClipper (not attributed),2026-01-29,2026-09-21,High
+C2,cofasl[.]shop,Remus,-,-,High
+C2,dikdiy[.]xyz,Remus,-,-,High
+C2,falcoju[.]shop,Remus (botnet 8355c966),-,-,High
+C2,famwili[.]shop,Remus (botnet 8355c966),-,-,High
+C2,fightwa[.]biz,Remus,-,-,High
+C2,gro.runtimeforge[.]cc,ACRStealer,-,-,High
+C2,organp[.]shop,Remus (botnet 42d38464),-,-,High
+C2,tricshp[.]shop,Remus (botnet 8355c966),-,-,High
+C2,ventuxe[.]biz,Remus,-,-,High
+C2,wci.packet-routing-engine[.]surf,ACRStealer,-,-,High
+C2,bendavo[.]su,Lumma,2025-12-23,2025-12-23,Low (Lumma MaaS infra)
+C2,conxmsw[.]su,Lumma,2025-12-23,2025-12-23,Low (Lumma MaaS infra)
+C2,exposqw[.]su,Lumma,2025-12-23,2025-12-23,Low (Lumma MaaS infra)
+C2,garnevf[.]cyou,Lumma,2025-12-23,2025-12-23,Low (Lumma MaaS infra)
+C2,narroxp[.]su,Lumma,2025-12-23,2025-12-23,Low (Lumma MaaS infra)
+C2,ozonelf[.]su,Lumma,2025-12-23,2025-12-23,Low (Lumma MaaS infra)
+C2,squatje[.]su,Lumma,2025-12-23,2025-12-23,Low (Lumma MaaS infra)
+C2,squeaue[.]su,Lumma,2025-12-23,2025-12-23,Low (Lumma MaaS infra)
+C2,vicareu[.]su,Lumma,2025-12-23,2025-12-23,Low (Lumma MaaS infra)
+C2,basilicros[.]su,Lumma,2026-01-24,2026-01-29,Low (Lumma MaaS infra)
+C2,bemuseqy[.]cyou,Lumma,2026-01-24,2026-01-24,Low (Lumma MaaS infra)
+C2,broguenko[.]su,Lumma,2026-01-24,2026-01-29,Low (Lumma MaaS infra)
+C2,familyriwo[.]su,Lumma,2026-01-24,2026-01-29,Low (Lumma MaaS infra)
+C2,hammernew[.]su,Lumma,2026-01-24,2026-01-29,Low (Lumma MaaS infra)
+C2,heavylussy[.]su,Lumma,2026-01-24,2026-01-29,Low (Lumma MaaS infra)
+C2,homuncloud[.]su,Lumma,2026-01-24,2026-01-29,Low (Lumma MaaS infra)
+C2,izzardtow[.]su,Lumma,2026-01-24,2026-01-29,Low (Lumma MaaS infra)
+C2,whitepepper[.]su,Lumma,2026-01-24,2026-01-29,Low (Lumma MaaS infra)
+C2,marrueye[.]cyou,Lumma,2026-01-25,2026-01-25,Low (Lumma MaaS infra)
+C2,89.110.82.119,"ACRStealer, RustyStealer",2026-01-29,2026-01-29,Medium-high
+C2,aliengp[.]cyou,Lumma,2026-01-29,2026-01-29,Low (Lumma MaaS infra)
+C2,212.34.155.34,ACRStealer,2026-02-07,2026-02-07,Medium-high
+C2,146.103.103.78,ACRStealer,2026-02-22,2026-02-22,Medium-high
+C2,darkbq[.]club,Lumma,2026-02-24,2026-02-24,Low (Lumma MaaS infra)
+C2,45.150.34.0,ACRStealer,2026-03-07,2026-03-07,Medium-high
+C2,195.10.205.2,ACRStealer,2026-03-17,2026-03-17,Medium-high
+C2,83.217.209.92,ACRStealer,2026-03-18,2026-03-18,Medium-high
+C2,83.142.209.192,Stealc,2026-03-27,2026-03-27,Medium-high
+C2,103.211.219.238,Remus,2026-04-01,2026-04-04,Medium-high
+C2,193.233.113.146,ACRStealer,2026-04-01,2026-04-01,Medium-high
+C2,72.61.25.108,Remus,2026-04-01,2026-04-06,Medium-high
+C2,padaz[.]pics,Remus,2026-04-01,2026-04-04,Medium-high
+C2,parky[.]pics,Remus,2026-04-01,2026-04-04,Medium-high
+C2,69.62.111.185,Remus,2026-04-06,2026-04-06,Low (shared global Remus C2)
+C2,lazzo[.]bet,Remus,2026-04-06,2026-04-06,Medium-high
+C2,morkaj[.]bet,Remus,2026-04-06,2026-04-06,Medium-high
+C2,147.93.81.142,Remus,2026-04-16,2026-05-01,Medium-high
+C2,45.85.147.53,Remus,2026-04-16,2026-04-16,Low (shared global Remus C2)
+C2,baxe[.]pics,Remus,2026-04-16,2026-04-16,Medium-high
+C2,prodxk[.]lol,Remus,2026-04-16,2026-05-01,Medium-high
+C2,83.217.208.25,Stealc,2026-04-24,2026-04-24,Medium-high
+C2,83.217.208.78,Vorishka,2026-04-29,2026-04-29,Medium-high
+C2,194.164.72.136,Remus,2026-05-01,2026-05-02,Low (shared global Remus C2)
+C2,firewai[.]biz,Remus,2026-05-01,2026-06-07,Low (shared global Remus C2)
+C2,103.30.145.217,Remus,2026-05-02,2026-05-02,Low (shared global Remus C2)
+C2,comples[.]biz,Remus,2026-05-02,2026-05-02,Low (shared global Remus C2)
+C2,185.102.115.17,Vorishka,2026-05-09,2026-05-25,Medium-high
+C2,89.117.56.119,Remus,2026-05-15,2026-05-15,Medium-high
+C2,dafkov[.]shop,Remus,2026-05-15,2026-05-15,Medium-high
+C2,45.141.27.68,Remus,2026-05-17,2026-05-17,Medium-high
+C2,stayba[.]shop,Remus,2026-05-17,2026-05-17,Medium-high
+C2,195.211.191.24,Remus,2026-05-20,2026-05-20,Medium-high
+C2,38.47.176.90,Remus,2026-05-20,2026-05-20,Medium-high
+C2,ciuzdaw[.]shop,Remus,2026-05-20,2026-05-20,Medium-high
+C2,mascard[.]biz,Remus,2026-05-20,2026-06-07,Low (shared global Remus C2)
+C2,solvueo[.]shop,Remus,2026-05-20,2026-05-20,Medium-high
+C2,woodfez[.]biz,Remus,2026-05-20,2026-06-07,Low (shared global Remus C2)
+C2,146.190.163.32,Remus,2026-05-25,2026-06-07,Low (shared global Remus C2)
+C2,180.188.198.176,Remus,2026-05-25,2026-05-25,Medium-high
+C2,ablackb[.]shop,Remus,2026-05-25,2026-06-07,Medium-high
+C2,carytui[.]vu,Lumma,2026-05-25,2026-06-07,Low (Lumma MaaS infra)
+C2,decrnoj[.]club,Lumma,2026-05-25,2026-06-07,Low (Lumma MaaS infra)
+C2,diplokb[.]cyou,Lumma,2026-05-25,2026-06-07,Low (Lumma MaaS infra)
+C2,genugsq[.]best,Lumma,2026-05-25,2026-06-07,Low (Lumma MaaS infra)
+C2,longmbx[.]click,Lumma,2026-05-25,2026-06-07,Low (Lumma MaaS infra)
+C2,menomou[.]shop,Remus,2026-05-25,2026-05-25,Medium-high
+C2,mushxhb[.]best,Lumma,2026-05-25,2026-06-07,Low (Lumma MaaS infra)
+C2,pomflgf[.]vu,Lumma,2026-05-25,2026-06-07,Low (Lumma MaaS infra)
+C2,strikql[.]shop,Lumma,2026-05-25,2026-06-07,Low (Lumma MaaS infra)
+C2,ulmudhw[.]shop,Lumma,2026-05-25,2026-06-07,Low (Lumma MaaS infra)
+C2,69.62.111.203,Remus,2026-06-07,2026-06-07,Medium-high
+C2,carogra[.]biz,Remus,2026-06-07,2026-07-22,Low (shared global Remus C2)
+C2,demale[.]shop,Remus,2026-06-07,2026-06-07,Medium-high
+C2,myrtler[.]biz,Remus,2026-06-07,2026-07-04,Medium-high
+C2,repqst[.]shop,Remus,2026-06-07,2026-06-07,Medium-high
+C2,youngel[.]biz,Remus,2026-06-07,2026-07-04,Low (shared global Remus C2)
+C2,193.148.56.145,Stealc,2026-07-04,2026-07-04,Medium-high
+C2,45.115.27.4,Vorishka,2026-07-04,2026-07-11,Medium-high
+C2,envelzm[.]xyz,Remus,2026-07-04,2026-07-04,Medium-high
+C2,fusesd[.]shop,Remus,2026-07-04,2026-07-04,Medium-high
+C2,proxy.fluxautomation[.]cc,ACRStealer,2026-07-04,2026-07-06,High (ACR subdomain + .cc pattern)
+C2,stream.flavorroute[.]cc,ACRStealer,2026-07-04,2026-07-04,High (ACR subdomain + .cc pattern)
+C2,tallyr[.]shop,Remus,2026-07-04,2026-07-04,Medium-high
+C2,static.stacksupport[.]cc,ACRStealer,2026-07-09,2026-07-10,High (ACR subdomain + .cc pattern)
+C2,160.20.109.75,Stealc,2026-07-11,2026-07-13,Medium-high
+C2,columna[.]lol,Remus,2026-07-11,2026-07-13,Low (shared global Remus C2)
+C2,geminyw[.]xyz,Remus,2026-07-11,2026-07-13,Low (shared global Remus C2)
+C2,87.120.104.81,Stealc,2026-07-12,2026-07-12,Medium-high
+C2,tzpx[.]courses,Remus,2026-07-15,2026-08-04,Low (shared global Remus C2)
+C2,vertefx[.]top,Remus,2026-07-15,2026-07-15,Medium-high
+C2,zelpx[.]garden,Remus,2026-07-15,2026-08-04,Low (shared global Remus C2)
+C2,160.20.109.33,"Stealc (Zames/james2, same RC4 traffic key)",2026-07-21,2026-07-31,Medium-high
+C2,fimmora[.]surf,Remus,2026-07-23,2026-08-04,Medium-high
+C2,160.20.109.16,Stealc,2026-07-30,2026-07-30,Medium-high
+Second-stage hosting,87.120.104.147,"Loader download server (SalatStealer with WARDEN or Stealc, DefendNot)",2026-07-31,2026-09-26,High
+C2,azurhay[.]shop,Remus,2026-08-04,2026-08-09,Medium-high
+C2,onesdto[.]shop,Remus,2026-08-04,2026-08-09,Medium-high
+C2,slyfogx[.]shop,Remus,2026-08-04,2026-08-09,Medium-high
+C2,130.12.180.211,Stealc,2026-08-06,2026-08-06,Medium-high
+C2,46.151.182.211,Stealc,2026-08-06,2026-08-06,Medium-high
+C2,177.3.208.226,Stealc,2026-08-07,2026-08-07,Medium-high
+C2,dl.connectivityplatform[.]cc,ACRStealer,2026-08-07,2026-08-07,High (ACR subdomain + .cc pattern)
+C2,193.148.56.226,Stealc,2026-08-08,2026-08-08,Medium-high
+C2,sso.caucasianjingling[.]cc,ACRStealer,2026-08-08,2026-08-08,High (ACR subdomain + .cc pattern)
+C2,beljaro[.]shop,Remus,2026-08-09,2026-08-12,Medium-high
+C2,tokjoza[.]shop,Remus,2026-08-09,2026-08-12,Medium-high
+C2,shkpiva[.]shop,Remus,2026-08-10,2026-08-15,Medium-high
+C2,wss.infrastructurecore[.]cc,ACRStealer,2026-08-10,2026-08-10,High (ACR subdomain + .cc pattern)
+C2,91.92.241.69,Stealc,2026-08-12,2026-08-13,Medium-high
+C2,mrlketo[.]shop,Remus,2026-08-13,2026-08-18,Medium-high
+C2,vexdico[.]shop,Remus,2026-08-13,2026-08-28,Medium-high
+C2,kupzovo[.]shop,Remus,2026-08-15,2026-08-22,Medium-high
+C2,app-api.embervault[.]cc,ACRStealer,2026-08-18,2026-08-18,High (ACR subdomain + .cc pattern)
+C2,zakuiru[.]shop,Remus,2026-08-19,2026-08-28,Medium-high
+C2,shhsift[.]click,Remus,2026-08-24,2026-08-28,Medium-high
+C2,systemformating[.]rest,WARDEN,2026-08-28,2026-08-28,High (one-word UA in Triage)
+C2,kaliop-weda[.]club,WARDEN,2026-09-03,2026-09-13,High (manually confirmed)
+C2,lily-philips[.]club,WARDEN,2026-09-12,2026-09-12,High (manually confirmed)
+C2,matie-bal[.]club,WARDEN,2026-09-14,2026-09-14,High (manually confirmed)
+C2,errakgrwenmjibedi[.]cc,WARDEN,2026-09-18,2026-09-18,High (one-word UA in Triage)
+C2,myufix[.]club,WARDEN,2026-09-18,2026-09-19,High (manually confirmed)
+C2,culture-shock[.]club,WARDEN,2026-09-19,2026-09-23,High (one-word UA in Triage)
+C2,kaiangelsystems[.]rest,WARDEN,2026-09-19,2026-09-20,High (one-word UA in Triage)
+C2,pis-doliz[.]club,WARDEN,2026-09-21,2026-09-23,High (one-word UA in Triage)
+C2,193.148.56.160,Stealc,2026-09-23,2026-09-23,Medium-high
+C2,qwont-support[.]club,WARDEN,2026-09-23,2026-09-23,High (one-word UA in Triage)
+C2,31.56.19.29,Stealc,2026-09-25,2026-10-15,Medium-high
+C2,telemetry.codehive[.]cc,ACRStealer,2026-09-25,2026-09-25,High (ACR subdomain + .cc pattern)
+C2,seerdfu[.]com,WARDEN,2026-09-26,2026-10-11,High (one-word UA in Triage)
+C2,hotelcalifornia[.]club,WARDEN,2026-09-27,2026-09-27,High (one-word UA in Triage)
+C2,vladfrombarcelona[.]club,WARDEN,2026-10-03,2026-10-03,High (one-word UA in Triage)
+C2,tony-sopranos[.]club,WARDEN,2026-10-07,2026-10-07,High (one-word UA in Triage)
+C2,migelgarciapakota[.]club,WARDEN,2026-10-08,2026-10-08,High (one-word UA in Triage)
+C2,191.217.210.185,Stealc,2026-10-11,2026-10-11,Medium-high
+C2,ayelife57[.]rest,WARDEN,2026-10-11,2026-10-11,High (manually confirmed)
+C2,buillingereio[.]com,WARDEN,2026-10-13,2026-10-13,High (one-word UA in Triage)
+C2,fmyummk[.]com,WARDEN,2026-10-15,2026-10-15,High (one-word UA in Triage)
+C2,23.94.252.54,Stealc,2026-10-18,2026-10-25,Medium-high
+C2,auru-spark[.]mom,WARDEN,2026-10-18,2026-10-18,High (one-word UA in Triage)
+C2,vishenka-abc[.]mom,WARDEN,2026-10-21,2026-10-25,High (one-word UA in Triage)
+C2,vivi-kita[.]mom,WARDEN,2026-10-21,2026-10-21,High (one-word UA in Triage)
+C2,waka-tune[.]mom,WARDEN,2026-10-25,2026-10-26,High (one-word UA in Triage)
+C2,193.111.117.22,Stealc,2026-10-26,2026-10-27,Medium-high
+C2,87.120.104.161,Stealc,2026-10-26,2026-10-26,Medium-high
+C2,vishn-yas[.]mom,WARDEN,2026-10-27,2026-10-27,High (one-word UA in Triage)
+C2,151.243.28.105,"CoinMiner, Stealc",2026-10-31,2026-11-01,Medium-high
+C2,venix-hub[.]mom,WARDEN,2026-11-01,2026-11-01,High (one-word UA in Triage)
+C2,vinip-xup[.]mom,WARDEN,2026-11-01,2026-11-03,High (one-word UA in Triage)
+C2,95.217.96.240,Stealc,2026-11-04,2026-11-04,Medium-high
+C2,pi-suxa56[.]mom,WARDEN,2026-11-04,2026-11-04,High (one-word UA in Triage)
+C2,176.65.144.16,Stealc,2026-11-07,2026-11-08,Medium-high
+C2,disik-xyz[.]mom,WARDEN,2026-11-07,2026-11-07,High (one-word UA in Triage)
+C2,def-hub01[.]mom,WARDEN,2026-11-08,2026-11-08,High (one-word UA in Triage)
+C2,soi-space[.]mom,WARDEN,2026-11-09,2026-11-09,High (one-word UA in Triage)
+C2 (compromised site),hippamsas[.]com,ZigClipper,2026-05-18,2026-05-20,Medium-high (MB tag/description)
+C2 (compromised site),muaklekcoop[.]com,"ACRStealer, Loader",2026-06-07,2026-06-07,Medium-high
+C2 (compromised site),zianiavocat.rosebaie[.]ma,-,2026-06-07,2026-06-07,Medium-high
+Second-stage hosting,150.241.66.54,Source of filezilla\[.\]cc (Kyonix),-,-,High
+Second-stage hosting,176.65.144.113,Second stage,-,-,Medium-high
+Second-stage hosting,185.102.115.135,Second stage,-,-,Medium-high
+Second-stage hosting,191.217.210.94,Source of cloudflare\[.\]gd and cartkee\[.\]cc; miners dropped by WARDEN,-,-,High
+Second-stage hosting,191.217.210.95,Second stage,-,-,High
+Second-stage hosting,64.89.160.71,Second stage,-,-,Medium-high
+Second-stage hosting,64.89.163.230,Second stage,-,-,Medium-high
+Second-stage hosting,85.11.161.51,Second stage,-,-,Medium-high
+Second-stage hosting,91.92.47.8,Second stage,-,-,Medium-high
+Second-stage hosting,cartkee[.]cc,"Kyonix/NiceNIC cluster (registered 2026-11-09, resolves to 191.217.210.94)",-,-,Medium
+Second-stage hosting,cloudflare[.]gd,Second stage,-,-,High
+Second-stage hosting,cryptpeer[.]com,Second stage,-,-,Medium-high
+Second-stage hosting,filezilla[.]cc,Second stage,-,-,High
+Second-stage hosting,peowlakjew[.]com,Second stage,-,-,Medium-high
+Second-stage hosting,practisingcertificateprotection[.]com,Second stage,-,-,Medium-high
+Second-stage hosting,pub-90177fa65de34e95abc6e25ef90c545b.r2[.]dev,Second stage,-,-,Medium-high
+Second-stage hosting,pub-df8fc65cb16a493f9ebe527a9db8c1f6.r2[.]dev,Second stage,-,-,Medium-high
+Second-stage hosting,twit-follow[.]vg,"CountLoader (loosely related, not SunWukong; Remus drop outside the stream)",-,-,Low (not SunWukong)
+Second-stage (compromised site),cehamilton[.]com,Second stage,-,-,Medium-high
+Second-stage (compromised site),cim-kolea[.]com,Second stage,-,-,Medium-high
+Second-stage (compromised site),cronicasdelcentro[.]com,Second stage,-,-,Medium-high
+Second-stage (compromised site),dcdivas[.]com,Second stage,-,-,Medium-high
+Second-stage (compromised site),heroestales[.]com,Second stage,-,-,Medium-high
+Second-stage (compromised site),hindustanagency[.]com,Second stage,-,-,Medium-high
+Second-stage (compromised site),kupunasvolpiano[.]com,Second stage,-,-,Medium-high
+Second-stage (compromised site),peniclean[.]com,Second stage,-,-,Medium-high
+Second-stage (compromised site),radiosanducito[.]uy,"Second stage (XPA.exe, Reader\_en\_install ps1)",-,-,Medium-high
+Second-stage (compromised site),rosebaie[.]ma,Unknown dropper (jqueryJcrop.php / Jcropgif.exe),-,-,High
+Second-stage (compromised site),wantsellonline[.]com,Second stage,-,-,Medium-high
+Second-stage (compromised site),www.hippamsas[.]com,Second stage,-,-,Medium-high
+Co-hosted with a C2 (Modat pivot),3285434136.growthtry[.]com,-,-,-,"Medium (co-hosted, unconfirmed)"
+Co-hosted with a C2 (Modat pivot),8c980be4342f8f69a7b50245850bdafa[.]org,-,-,-,"Medium (co-hosted, unconfirmed)"
+Co-hosted with a C2 (Modat pivot),9f2b2b737f97e86cece34d59e9d712c9[.]com,-,-,-,"Medium (co-hosted, unconfirmed)"
+Co-hosted with a C2 (Modat pivot),api.injuries[.]to,-,-,-,"Medium (co-hosted, unconfirmed)"
+Co-hosted with a C2 (Modat pivot),app.injuries[.]lu,-,-,-,"Medium (co-hosted, unconfirmed)"
+Co-hosted with a C2 (Modat pivot),app.injuries[.]to,-,-,-,"Medium (co-hosted, unconfirmed)"
+Co-hosted with a C2 (Modat pivot),ayrseu[.]shop,-,-,-,"Medium (co-hosted, unconfirmed)"
+Co-hosted with a C2 (Modat pivot),b3ae36f8c0b13dfac8d6cbe523927ed2[.]net,-,-,-,"Medium (co-hosted, unconfirmed)"
+Co-hosted with a C2 (Modat pivot),baf449bf40763d7e8d7608c720e96241[.]info,-,-,-,"Medium (co-hosted, unconfirmed)"
+Co-hosted with a C2 (Modat pivot),brigne[.]top,-,-,-,"Medium (co-hosted, unconfirmed)"
+Co-hosted with a C2 (Modat pivot),chromap[.]biz,-,-,-,"Medium (co-hosted, unconfirmed)"
+Co-hosted with a C2 (Modat pivot),daisyz[.]shop,-,-,-,"Medium (co-hosted, unconfirmed)"
+Co-hosted with a C2 (Modat pivot),fastno.coretraffic[.]org,-,-,-,"Medium (co-hosted, unconfirmed)"
+Co-hosted with a C2 (Modat pivot),grmn3.solonet[.]homes,-,-,-,"Medium (co-hosted, unconfirmed)"
+Co-hosted with a C2 (Modat pivot),havelbeenpwned[.]net,-,-,-,"Medium (co-hosted, unconfirmed)"
+Co-hosted with a C2 (Modat pivot),iot.servicekeeda[.]com,-,-,-,"Medium (co-hosted, unconfirmed)"
+Co-hosted with a C2 (Modat pivot),leafot[.]xyz,-,-,-,"Medium (co-hosted, unconfirmed)"
+Co-hosted with a C2 (Modat pivot),logged[.]tg,-,-,-,"Medium (co-hosted, unconfirmed)"
+Co-hosted with a C2 (Modat pivot),mammeap[.]shop,-,-,-,"Medium (co-hosted, unconfirmed)"
+Co-hosted with a C2 (Modat pivot),nl3.unlockvpn[.]online,-,-,-,"Medium (co-hosted, unconfirmed)"
+Co-hosted with a C2 (Modat pivot),no.snowfall[.]top,-,-,-,"Medium (co-hosted, unconfirmed)"
+Co-hosted with a C2 (Modat pivot),oxawa[.]top,-,-,-,"Medium (co-hosted, unconfirmed)"
+Co-hosted with a C2 (Modat pivot),pine-cloud.whit3[.]net,-,-,-,"Medium (co-hosted, unconfirmed)"
+Co-hosted with a C2 (Modat pivot),pl.envy0xc0[.]com,-,-,-,"Medium (co-hosted, unconfirmed)"
+Co-hosted with a C2 (Modat pivot),prairak[.]biz,-,-,-,"Medium (co-hosted, unconfirmed)"
+Co-hosted with a C2 (Modat pivot),reservoq[.]biz,-,-,-,"Medium (co-hosted, unconfirmed)"
+Co-hosted with a C2 (Modat pivot),robiox.com[.]py,-,-,-,"Medium (co-hosted, unconfirmed)"
+Co-hosted with a C2 (Modat pivot),roblox.com[.]am,-,-,-,"Medium (co-hosted, unconfirmed)"
+Co-hosted with a C2 (Modat pivot),roblox.com[.]do,-,-,-,"Medium (co-hosted, unconfirmed)"
+Co-hosted with a C2 (Modat pivot),roblox.com[.]ml,-,-,-,"Medium (co-hosted, unconfirmed)"
+Co-hosted with a C2 (Modat pivot),sijvora[.]shop,-,-,-,"Medium (co-hosted, unconfirmed)"
+Co-hosted with a C2 (Modat pivot),socihr[.]lol,-,-,-,"Medium (co-hosted, unconfirmed)"
+Co-hosted with a C2 (Modat pivot),stuff-wizards[.]ru,-,-,-,"Medium (co-hosted, unconfirmed)"
+Co-hosted with a C2 (Modat pivot),sw2ddk.vault-connect[.]online,-,-,-,"Medium (co-hosted, unconfirmed)"
+Co-hosted with a C2 (Modat pivot),sweetvp[.]xyz,-,-,-,"Medium (co-hosted, unconfirmed)"
+Co-hosted with a C2 (Modat pivot),utiliq[.]xyz,-,-,-,"Medium (co-hosted, unconfirmed)"
+Co-hosted with a C2 (Modat pivot),vod24.ostv[.]info,-,-,-,"Medium (co-hosted, unconfirmed)"
+Co-hosted with a C2 (Modat pivot),web-sto.mogae[.]shop,-,-,-,"Medium (co-hosted, unconfirmed)"
+Co-hosted with a C2 (Modat pivot),www.logged[.]tg,-,-,-,"Medium (co-hosted, unconfirmed)"
+Co-hosted with a C2 (Modat pivot),www.robiox.com[.]py,-,-,-,"Medium (co-hosted, unconfirmed)"
+Co-hosted with a C2 (Modat pivot),www.roblox.com[.]am,-,-,-,"Medium (co-hosted, unconfirmed)"
+Co-hosted with a C2 (Modat pivot),www.roblox.com[.]do,-,-,-,"Medium (co-hosted, unconfirmed)"
+Co-hosted with a C2 (Modat pivot),www.roblox.com[.]ml,-,-,-,"Medium (co-hosted, unconfirmed)"
+Co-hosted with a C2 (Modat pivot),www.stuff-wizards[.]ru,-,-,-,"Medium (co-hosted, unconfirmed)"
+Co-hosted with a C2 (Modat pivot),zsigmu[.]shop,-,-,-,"Medium (co-hosted, unconfirmed)"
+OffLoader infrastructure,bitecelery[.]xyz,OffLoader (VT 79cd8f9c8c77),-,-,High (VT behaviour)
+OffLoader infrastructure,peacebat[.]cfd,OffLoader (VT 79cd8f9c8c77),-,-,High (VT behaviour)
+OffLoader infrastructure,rabbitsbird[.]info,OffLoader,-,-,High (behind Cloudflare)
+OffLoader infrastructure,stretchhot[.]info,OffLoader,-,-,High (behind Cloudflare)
+OffLoader infrastructure,structurespot[.]info,OffLoader,-,-,High (behind Cloudflare)
+Second-stage hosting,funneldiy\[.\]com,PavinLoader (Remus second stage),2026-08-21,-,High (manually confirmed)
+Second-stage hosting,titanwall[.]vg,CountLoader (Remus second stage),2026-08-07,2026-08-18,High
+C2,snconor[.]vg,CountLoader (via ACRStealer dropped by Remus),2026-05-15,2026-05-15,High
+Second-stage hosting (compromised site),fiinterchillers[.]com,ACRStealer (Remus second stage),2026-05-15,2026-05-15,High
+Second-stage hosting,150.241.64.28,ZigClipper (not attributed),2026-01-29,2026-02-09,High
+Second-stage hosting,185.242.3.239,ACRStealer (ACRStealer second stage),2026-03-07,2026-03-07,High
+C2,lb.propertyfind[.]cc,ZigClipper (not attributed),2026-07-29,2026-08-03,High
+C2,kkc.vogueatelier[.]cc,ZigClipper (not attributed),2026-07-09,2026-07-10,High
+C2,kffd3.vexlatech[.]cc,ZigClipper (not attributed),2026-07-12,2026-07-13,High

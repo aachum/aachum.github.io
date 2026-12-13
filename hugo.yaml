@@ -1,0 +1,71 @@
+baseURL: "https://aachum.github.io/website/"
+title: "aachum"
+locale: "en-US"
+theme: "PaperMod"
+enableRobotsTXT: true
+buildDrafts: false
+pagination:
+  pagerSize: 10
+
+outputs:
+  home: [HTML, RSS, JSON]
+
+taxonomies:
+  tag: tags
+  category: categories
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: true
+  highlight:
+    noClasses: false
+    codeFences: true
+    guessSyntax: false
+
+params:
+  env: production
+  description: "Threat intelligence and malware research by Izan Pérez Perpén (aachum)."
+  author: "Izan Pérez Perpén (aachum)"
+  defaultTheme: dark
+  disableThemeToggle: true
+  ShowReadingTime: true
+  ShowPostNavLinks: true
+  ShowBreadCrumbs: true
+  ShowCodeCopyButtons: true
+  ShowWordCount: false
+  ShowRssButtonInSectionTermList: true
+  ShowToc: true
+  TocOpen: false
+  hideFooter: false
+  dateFormat: "2 January 2006"
+  homeInfoParams:
+    Title: "Threat intelligence & malware research"
+    Content: >-
+      Independent research on infostealers, loaders and the pay-per-install networks that distribute them.
+      Reports by Izan Pérez Perpén (aachum), contributor to abuse.ch MalwareBazaar.
+      All research is TLP:CLEAR unless stated otherwise.
+  socialIcons:
+    - name: x
+      url: "https://x.com/iamaachum"
+    - name: github
+      url: "https://github.com/aachum"
+    - name: rss
+      url: "index.xml"
+  assets:
+    disableHLJS: true
+
+menu:
+  main:
+    - identifier: research
+      name: Research
+      url: /research/
+      weight: 10
+    - identifier: tags
+      name: Tags
+      url: /tags/
+      weight: 20
+    - identifier: about
+      name: About
+      url: /about/
+      weight: 30

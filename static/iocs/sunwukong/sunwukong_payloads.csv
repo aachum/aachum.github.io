@@ -1,0 +1,304 @@
+first_seen_utc,sha256,family,source
+2025-12-23 18:29,0550c70388d308950b0167218b071866e56ac916bb47d1586f043729befc165d,Lumma,My tracker: selectiveupload[.]com/dondino.exe
+2026-01-24 15:31,325a7645cf76073677f96010aa2414777f7619755acc1a2d5519462ccd8e5bf5,Lumma,My tracker: selectiveupload[.]com/dondino.exe
+2026-01-25 14:29,4a58cddf58435367ded0958fe806f3ad68efee97a2a4c152e3b9c081f5993ce5,Lumma,My tracker: selectiveupload[.]com/dondino.exe
+2026-01-29 20:40,1d7db4457a2c442d540aaa9c275d11123818dfcf76bd6ae7f32796ca2033dbac,Lumma,My tracker: selectiveupload[.]com/dondino.exe
+2026-01-29 20:45,bfe939c05dae662080547bfe93a97e53ed8b47bb941513aa54b0949acbba545d,ACRStealer,My tracker: sunwukongs[.]com/sunwukong.exe
+2026-02-01 15:35,c9d1f6ff13667ea99633bfbe20475613e6f0de73fb8782645ee3eaba114133b4,ACRStealer,VirusTotal name: sunwukong.exe
+2026-02-03 10:28,284dd1793cac47661b2c962eef3c6eb4e1d106c0f50fa5f8a7cc4fa0cbab7114,ACRStealer,VirusTotal name: sunwukong.exe
+2026-02-07 13:10,c49abbd422e0db4210357254489abab7be42ada7b5448e87a98d6e5574f00673,ACRStealer,My tracker: sunwukongs[.]com/sunwukong.exe
+2026-02-09 03:49,902afe0044bcf4514ecc58143c54a0fb66fd86e78ba5ed79fb73dae68be57ddb,ACRStealer,VirusTotal name: sunwukong.exe
+2026-02-09 09:02,a1a618c6024da65c1f09304c73854dfd51a760507605f1f2b0f94a6bff2c3923,ACRStealer,VirusTotal name: sunwukong.exe
+2026-02-17,a5a0ac2f88c6a3aec586a26b0ab06a9811542c59b1ef5803bacf49ae71fbd09f,ACRStealer,URLhaus: sunwukongs[.]com/sunwukong.exe
+2026-02-22 12:28,f8f3e39ae42eb22301aecf38c7a1c74ad79f650c97e7cd75b8b6d846b1831933,ACRStealer,My tracker: plasteredplayn[.]com/sunwukongs.exe
+2026-02-24 19:34,5786ed5c35dac3d70da2065ac0c74c3055fe2976a48f7381985cadf29c541d0c,Lumma,My tracker: plasteredplayn[.]com/sunwukongs.exe
+2026-03-07 14:22,430b69b2268bb1f2f0821c8cf65d648917e1d13fd5c6f945b5830534e1d0e559,ACRStealer,My tracker: plasteredplayn[.]com/sunwukongs.exe
+2026-03-15 17:31,099b9d1682e9261627c675e2175e6a7bd153babe8e1481b5d867369ced7d0d1d,ACRStealer,VirusTotal name: sunwukongs.exe
+2026-03-17 21:02,8ac1c5ccafeaac4bcd19d9ca5f182980e00cd6c5fba048990e21c5fd6623c820,ACRStealer,My tracker: plasteredplayn[.]com/sunwukongs.exe
+2026-03-18 22:07,3d7e9e61ddc414e65a76eb579c0fa65edb1298d4b000b85105c7b7aad468b1d2,ACRStealer,My tracker: plasteredplayn[.]com/sunwukongs.exe
+2026-03-21 19:42,2263a75d39d17756dcb742f686eed84a269555d4cf46cb4da34ae186cb069ae6,ACRStealer,VirusTotal name: sunwukongs.exe
+2026-03-27 21:47,de6aa3a1a821b8a321bcbebf0a467166f5433ca2e3c1e50a7d11bcf9663aa09b,Stealc,My tracker: plasteredplayn[.]com/sunwukongs.exe
+2026-04-01 11:58,11acea5515c1b6124820eff92e45e6187c2393ba34a05c3ad4b82e58e64e815d,ACRStealer,My tracker: plasteredplayn[.]com/sunwukongs.exe
+2026-04-01 20:19,a41888572af2c2a229dd1ac33f9d18ec683ae8941fcfd295d253edc52e8ff347,Remus,My tracker: plasteredplayn[.]com/sunwukongs.exe
+2026-04-02 21:10,1713b425157a02715f62c250ab2ca039f02923be43ed8715044a99f9947c7be3,Remus,My tracker: plasteredplayn[.]com/sunwukongs.exe
+2026-04-04 00:35,fe39618cf95e1aed7487364f17ebc3a727a3c1f8f68722671214bc6252045f61,Remus,My tracker: plasteredplayn[.]com/sunwukongs.exe
+2026-04-06 20:20,cf87e503337479f15b7f9394e70269dccb351dcecf1f9d82620a8af6618bff92,Remus,My tracker: plasteredplayn[.]com/sunwukongs.exe
+2026-04-07 20:35,445ae1255969696cfee5823f3d64d4c0fb9e81c636edf5fe71ba503b8ca58d14,Remus,VirusTotal name: sunwukongs.exe
+2026-04-16 22:50,5a509d88669f780465bc59ad9bd092fc3ab4538b6b2653ad02173f1197c23fd1,Remus,My tracker: plasteredplayn[.]com/sunwukongs.exe
+2026-04-24 23:13,711199755fc55ac8185e64fe03bcc07aade1d449bd30e4bf7b898436d6eb3685,Stealc,My tracker: plasteredplayn[.]com/sunwukongs.exe
+2026-04-29 16:52,8bbd5525d11b0aeecd5d9bc385c080cf2fd1b4a6aba76caf62b16426a0840ba2,Vorishka,My tracker: plasteredplayn[.]com/sunwukongs.exe
+2026-05-01 15:28,5eb440933efc934628399697e2bca83ac41cefbb7c653dae1b91113596c4755e,Remus,My tracker: plasteredplayn[.]com/sunwukongs.exe
+2026-05-02,28d0f6d874866fa512432e6490f3fd1113dc0efd5a7e0e324437da8d8b2c9cf7,Remus,URLhaus: plasteredplayn[.]com/sunwukongs.exe
+2026-05-02 12:16,d49f69b555858ae50827b2df8af7b14b6674f9f1dcc83c158edf9db90339d9ad,Remus,My tracker: plasteredplayn[.]com/sunwukongs.exe
+2026-05-04,9b269a26465cf309d2dddd31efd4dca22cafda84752f8c8aa3130c18e33a9730,Vorishka,URLhaus: plasteredplayn[.]com/sunwukongs.exe
+2026-05-04,c9e71805e48daa579bfc7b3c429a86ba95af99b9eaf6b96e8444f98240260919,Vorishka,URLhaus: plasteredplayn[.]com/sunwukongs.exe
+2026-05-09 14:14,30483602b9f632e1192985b58aa0e7f8ee2286daef6c35abd13020779394e918,Vorishka,My tracker: plasteredplayn[.]com/sunwukongs.exe
+2026-05-14 23:58,9d3a41f374b1baf9d9f7c6bef332749ee9eb68b9fefd3ec64311336dcf2e6f3e,Vorishka,My tracker: plasteredplayn[.]com/sunwukongs.exe
+2026-05-15 20:37,89b1b3c8ccdca7046fe30361f1fd9e70bd501daea2a28988ffa028c3428c680b,Remus,My tracker: plasteredplayn[.]com/sunwukongs.exe
+2026-05-17 01:01,fb8bdba791f8c4dcd097785ac52105316bea737360ace0e5f78738286a190426,Remus,My tracker: plasteredplayn[.]com/sunwukongs.exe
+2026-05-18 16:40,d7bfba6f3028a1a63e298711aa89b8829d2404e5707657e01389683284bf42ec,Vorishka,My tracker: plasteredplayn[.]com/sunwukongs.exe
+2026-05-19,1d2859c43d4b0d56b9c21e9bad3ffd02b729e86e800d0f2fec725a68c7584481,Remus,URLhaus: plasteredplayn[.]com/sunwukongs.exe
+2026-05-20 20:25,9cedc639b3247beecb25b28b5f4a12e5586ed46db140a5f1c09ca16f2781461b,Remus,My tracker: plasteredplayn[.]com/sunwukongs.exe
+2026-05-20 20:28,4ff549f761c0805e6b2763783f79b878db8925523a4744aa2742aed2ebaa6a09,Vorishka,My tracker: plasteredplayn[.]com/sunwukongs.exe
+2026-05-20 20:29,cd8ec81fd606ec247099b58e845bb5547ee05a46fd46e732b06397587917e842,Remus,My tracker: plasteredplayn[.]com/sunwukongs.exe
+2026-05-23,04182538d940c58320e1faefdf6f8645e3270e498f8f41f073959a33e5e22559,Vorishka,URLhaus: plasteredplayn[.]com/sunwukongs.exe
+2026-05-23,84705a48cd1e868dc45ca6f42d565cf1c2a3c44def8fe25f7f15e5b3962bc5e8,Remus,URLhaus: plasteredplayn[.]com/sunwukongs.exe
+2026-05-24,f3a095122d4f4fba320b319b56707fb2dc8e213b301890f9ca13918c37d39fa4,Remus,URLhaus: plasteredplayn[.]com/sunwukongs.exe
+2026-05-25 21:21,3aca18df0426522e0c301a55dae3d892b2009719854207b4bae45f4c94403c9f,Remus,My tracker: plasteredplayn[.]com/sunwukongs.exe
+2026-05-25 21:24,fa16b64ae95d6492be2074e65a0d6eae3ddb8adb9706f41f1fb0ad71c50aa7ce,Vorishka,My tracker: plasteredplayn[.]com/sunwukongs.exe
+2026-05-25 21:27,e03dd36f22e24a323f8db11ba3a220786ea14c5617538b5433911e5a6d1f66a3,Lumma + Remus,My tracker: plasteredplayn[.]com/sunwukongs.exe
+2026-05-26,faa32ac2a1af9c0bdf39a6430313bdc3fe8b5e3e48d2d0a0cdecb96c960548c8,Lumma,URLhaus: plasteredplayn[.]com/sunwukongs.exe
+2026-05-28,3f7d51dd1fd7024371b155765420f2220d247a49fdc593b2eae02bc96b2a206c,Lumma,URLhaus: plasteredplayn[.]com/sunwukongs.exe
+2026-05-28,c69b14a0503d3cedeabb0131f533b44945502d41841152e5ebe8072417d1ff5f,Lumma,URLhaus: plasteredplayn[.]com/sunwukongs.exe
+2026-05-29,07ed241e145a1057e4a409e8e0a2d3af39591e00821058de2a37c9e3b28eabdc,Remus,URLhaus: plasteredplayn[.]com/sunwukongs.exe
+2026-05-29,0c223556319d7456dcb17148500774401972b9599ada517ca2d73b2c7270ae1d,ACRStealer,URLhaus: plasteredplayn[.]com/sunwukongs.exe
+2026-05-30,6ae6391a694a92578589170102aa39399e44b73733ad2c55df18895a5b72bdc9,HijackLoader → ACRStealer,URLhaus: plasteredplayn[.]com/sunwukongs.exe
+2026-06-01,bd3212b7817930f70481b1f1d136b353d8b0a5454beefc82a35c6d3298a89a1e,Remus,URLhaus: plasteredplayn[.]com/sunwukongs.exe
+2026-06-02,04d82bcded401045098407487e67e8e98657fba7aa635c2269d136fe19842bc7,ACRStealer,URLhaus: plasteredplayn[.]com/sunwukongs.exe
+2026-06-02,88c1830fa1b9155e91c69de2d39b997610850d14e82e5c7fd22b10f1363988d0,Lumma,URLhaus: plasteredplayn[.]com/sunwukongs.exe
+2026-06-02,d716487bfa00e53cefc2f4ece5f15cb701bb6856daf75ac531797a01522153bf,Lumma,URLhaus: plasteredplayn[.]com/sunwukongs.exe
+2026-06-03,0d750279388344519cf6d59be77d9f35a3a6382e13bd0b4daf5ec35100444717,Unknown,URLhaus: plasteredplayn[.]com/sunwukongs.exe
+2026-06-03,87f65e13bc19c477c445fed1a68929d15e280c5b7741fd5165972af468d431ec,ACRStealer,URLhaus: plasteredplayn[.]com/sunwukongs.exe
+2026-06-04,24e18512188e3685c1a5909fbcab8f53691834b47b3ce05de527242c48f484fa,Dropper (ACRStealer + Remus),URLhaus: plasteredplayn[.]com/sunwukongs.exe
+2026-06-07 12:40,d577265f773987649e03c911e95cab0705107db54808e03ae250fb7697b79428,Remus,My tracker: plasteredplayn[.]com/sunwukongs.exe
+2026-06-07 12:41,69d92815865bea3b8266f56c096d5e4a01528aabc98dcb00ef34ea9ba77c5fdf,Remus,My tracker: plasteredplayn[.]com/sunwukongs.exe
+2026-06-07 12:42,759ae151308b901cc721205f6029801bb0e38614d2e586c6bfe130ca6e42ab68,Lumma,My tracker: plasteredplayn[.]com/sunwukongs.exe
+2026-06-07 12:44,f04032b30bc54a3a01b2c013edeeca79e26337c95721f88cf3305f99626a6d0e,Lumma,My tracker: plasteredplayn[.]com/sunwukongs.exe
+2026-06-07 12:45,196f535db37f3493852daca439f45862c81d55ae42de3e63f6ee6dd35eb175d9,"Loader (compromised sites, unattributed)",My tracker: plasteredplayn[.]com/sunwukongs.exe
+2026-06-07 12:46,0bd9d46a323470a96146724ac4a7d0c71b351033139f05b74db79560cb0f2047,Remus,My tracker: plasteredplayn[.]com/sunwukongs.exe
+2026-06-07 13:08,0ab83feefb3ea1ba67dd9834bb489ca3c9ad311a49f3afa1e1ba9b72de22ef76,ACRStealer,My tracker: plasteredplayn[.]com/sunwukongs.exe
+2026-06-07 13:56,371c42cf9d9073220796f1a7005c006c3e8e816fc72065297c80294585442bc2,ACRStealer,My tracker: plasteredplayn[.]com/sunwukongs.exe
+2026-06-08,fc7ebe0f4376bf5d0472e87952ffbb25d232d1519a63e044a9eea2f2c5a8b65c,Remus,URLhaus: plasteredplayn[.]com/sunwukongs.exe
+2026-06-09,9e2e72a26fa15c89034a2fb60e781ba676c12941641fe4e1a14a33ca3a9478bd,Remus,URLhaus: plasteredplayn[.]com/sunwukongs.exe
+2026-06-09,e7b4603170acc4bf93f058df2e6239513638b2928561d07ece0246e57f7def5b,Dropper (ACRStealer + Remus),URLhaus: plasteredplayn[.]com/sunwukongs.exe
+2026-06-10,d1fcd185dd9b18bd39082dd15414d70eec8324171d4583185634204c992a1ef1,Dropper (ACRStealer + Remus),URLhaus: plasteredplayn[.]com/sunwukongs.exe
+2026-06-10,e0fa3d8a58dd358448888a6194b36bc2c252628e4331b26547691199556d2f45,Remus,URLhaus: plasteredplayn[.]com/sunwukongs.exe
+2026-06-14,5205c3eec591a1a025bd4d9d2d2d98c04b2723f7785a2d0e5382572ddeee6b4e,Remus,URLhaus: plasteredplayn[.]com/sunwukongs.exe
+2026-06-15,8db1392ac2d251159edfeef8e80c79e1041daafbdba0ef48710eae1f92c6043b,Remus,URLhaus: plasteredplayn[.]com/sunwukongs.exe
+2026-06-16,18bc85d3bdb714c0f844a7e7216199756424588b3c13d63ac03cadca040db0ee,Remus,URLhaus: plasteredplayn[.]com/sunwukongs.exe
+2026-06-21,d3a1a92d59603a28017eddc92e2ab6edd494f8261789b8db2d0a55c1985f5579,Vorishka,URLhaus: plasteredplayn[.]com/sunwukongs.exe
+2026-06-22,42e2ae31e6fb82b97294ab1ea4c77835eb2c51a8f9d37779dbd6a398b9f6544b,Vorishka,URLhaus: plasteredplayn[.]com/sunwukongs.exe
+2026-06-22,abb567030783490103cd3b5b5e075aaf5a4bb35379188fe8389317a5a514a9af,Vorishka,URLhaus: plasteredplayn[.]com/sunwukongs.exe
+2026-06-22,f3355943d1b279778879cbe6f036bd1b2f86b6e33ef1c4b1f4896a4e540b3593,Vorishka,URLhaus: plasteredplayn[.]com/sunwukongs.exe
+2026-06-23,8d1d950db0ce79542a79c712ff14e1dd28f1df91eb040ebc170f8cee018ffe3f,Stealc,URLhaus: plasteredplayn[.]com/sunwukongs.exe
+2026-06-24,8f67bf36b86cd9a6ad0b9f9099f972e11613a7b96eb99a4ffd25da459b9a8127,ACRStealer,URLhaus: plasteredplayn[.]com/sunwukongs.exe
+2026-06-24,f49485d5758e5231363af0b01b4587be3449f16e3b741e7df4930d53089fffe7,Stealc,URLhaus: plasteredplayn[.]com/sunwukongs.exe
+2026-06-25,ab588b64bcfcfea083c08da3ed74d1a32c935b5a2490cd1563fe712ffaa15aa6,Remus,URLhaus: plasteredplayn[.]com/sunwukongs.exe
+2026-07-04 15:22,0347bfabe6d27d89ada9a4ddf3209c4d9e713345067fb678d811ca685c89baa5,Remus,My tracker: plasteredplayn[.]com/sunwukongs.exe
+2026-07-04 15:23,d30c60b0810c99fd53c4aefb350270c88bec862a450ebbd091f92e78a9625cdb,Remus,My tracker: plasteredplayn[.]com/sunwukongs.exe
+2026-07-04 15:23,e06b1e86f594f6ff031de5225e362d5fa9d45791000dd08a68295ed6ee44d6dd,Remus,My tracker: plasteredplayn[.]com/sunwukongs.exe
+2026-07-04 15:23,795c58e3dbf18a4541913768eb4adc9d7645e2eadd29b69d8f93fa54d14897af,Remus,My tracker: plasteredplayn[.]com/sunwukongs.exe
+2026-07-04 15:24,2ad86e531657d323c0bd6c64b7ff3423ae7d63ee7523b4878465aac21fade926,Remus,My tracker: plasteredplayn[.]com/sunwukongs.exe
+2026-07-04 15:24,9717512548e83fa4eb12d4f7db442e8aabbda304293681986699c9a758ef6cba,Stealc,My tracker: plasteredplayn[.]com/sunwukongs.exe
+2026-07-04 15:24,d12151b3b647b31df2ac581f3a2fa45a1990e4fcd49dc0161726e281a421dd8a,Stealc,My tracker: plasteredplayn[.]com/sunwukongs.exe
+2026-07-04 15:24,ff4e55def75cd7ef005ab318e990b82f2b6350b338fbe8c8a59891fc3f176f3c,Vorishka,My tracker: plasteredplayn[.]com/sunwukongs.exe
+2026-07-04 15:25,3adc58166e4d498f32d91087f3b0756b4545a823c17b18d9624cb2b9e37818b1,Vorishka,My tracker: plasteredplayn[.]com/sunwukongs.exe
+2026-07-04 15:25,d172a7d40b90b60d152c59ceab774b9568ad90f82705fe4dc0ed92f9cb62d450,ACRStealer,My tracker: plasteredplayn[.]com/sunwukongs.exe
+2026-07-04 16:01,1521dcb77c62ccd7b8a4613befac392da9dfdf25980cd3a84c5526c93d549755,ACRStealer,My tracker: saudakaccha[.]com/QuickFetch.exe
+2026-07-05 09:52,42fa6071fd7cf7ac8ff6740d6c297f5b8527a93116f84146a515449070abf488,ACRStealer,My tracker: saudakaccha[.]com/QuickFetch.exe
+2026-07-06 15:52,de13fc09ba8a1213989f6cf30e6612d7f8bfe939fa02d2ea12f15a631d696525,ACRStealer,My tracker: saudakaccha[.]com/QuickFetch.exe
+2026-07-09 17:30,ba52a19f0d5122e39768a35c97a786d7e65360afc1d2422277231cf7d5ba792c,ACRStealer,My tracker: saudakaccha[.]com/QuickFetch.exe
+2026-07-10 22:52,a2f29f078ddd41e2544e3750feba5e60c6f70a8a185e1ec960fcf3cadd663d28,ACRStealer,My tracker: saudakaccha[.]com/QuickFetch.exe
+2026-07-11 14:52,1d9b44ff02821dbe186f121b8674e5e621d0e7ba9f876e3cf1e918f15817f13c,Stealc,My tracker: saudakaccha[.]com/QuickFetch.exe
+2026-07-11 15:52,13ef08faa437a06751eedeb6ba64c1d0edcfb8d381524855cc86b12d9220bbca,Vorishka,My tracker: saudakaccha[.]com/QuickFetch.exe
+2026-07-11 16:52,dd255b896e9bb61ada543cc6ad859ba9ba9578fd9140c9a9864a8e303bb0d36f,Remus,My tracker: saudakaccha[.]com/QuickFetch.exe
+2026-07-11 23:52,30add75b83a74e078a70e970d8ae2b604cac0d4a06e3e03bd61b9faeba64e5f3,Remus,My tracker: saudakaccha[.]com/QuickFetch.exe
+2026-07-12 09:52,7ae44ecd94c5e10f560e78539d4dba8b10d2ddcaf551d1321d81f7d97b771d5d,Remus,My tracker: saudakaccha[.]com/QuickFetch.exe
+2026-07-12 21:52,7d09e2f4a9ee25024a1498f833448d095787e6faf8908ed9ed3fe536032c0de6,Stealc,My tracker: saudakaccha[.]com/QuickFetch.exe
+2026-07-13 14:52,09abf355cbd02decf15685d6dfc47e032edd30546da64425e56721490695ffbb,Stealc,My tracker: saudakaccha[.]com/QuickFetch.exe
+2026-07-13 19:52,d9824b3a6894de0606a03a23417f1c7e780ee0b5655f724dbfa455601e13eb8e,Remus,My tracker: saudakaccha[.]com/QuickFetch.exe
+2026-07-15 12:52,7726151c760826a29ca87856f71f27cbcfbb3f3e709d0e4574387465e43dda01,Remus,My tracker: saudakaccha[.]com/QuickFetch.exe
+2026-07-15 14:52,447e85dc5dfa56f094fda01505ada0661cc6c391850951158ec5b11d3963af0b,Remus,My tracker: saudakaccha[.]com/QuickFetch.exe
+2026-07-15 15:52,6bbf62680494e07a4bb0ff4a2d526e502983ec6b0dcd9cd933cec352074833c4,Remus,My tracker: saudakaccha[.]com/QuickFetch.exe
+2026-07-15 16:52,c541350abf147807e5c8692f5a8d713e730fa49ecbd75706aca7805f2f500dd9,Remus,My tracker: saudakaccha[.]com/QuickFetch.exe
+2026-07-15 18:52,966365f729aadfc95f0450a1a605422b63d7fc2628310108e26054ed04fbf03b,Remus,My tracker: saudakaccha[.]com/QuickFetch.exe
+2026-07-15 19:52,d3490c3fd72cb91400c6fa646531c09aa5aa9659f8ba58e7d6fdc9af37051118,Remus,My tracker: saudakaccha[.]com/QuickFetch.exe
+2026-07-18 19:52,de2242d7b25c7129db2db9d37c4d3b10388769a9d69c02ed24df4d9375ae9bfd,Remus,My tracker: saudakaccha[.]com/QuickFetch.exe
+2026-07-19 08:52,9165775115574e755cc95bd2aa1a0b3efe2b20c720fb056cfe90669bf8c1d6ec,Remus,My tracker: saudakaccha[.]com/QuickFetch.exe
+2026-07-19 21:52,5f85e22acb86ebc9031256efb11af9f1eed58621312a0c0bf448fe699e809c92,Remus,My tracker: saudakaccha[.]com/QuickFetch.exe
+2026-07-21 10:52,f98e46fd4392e8f862317cf7a7ff96f92ddbb8f6399d9ba89f55e34bc131fe89,Remus,My tracker: saudakaccha[.]com/QuickFetch.exe
+2026-07-21 19:52,a42d6c45a80c597e1ced0c59b76761d95ada94c7510176f32186eab043d85e25,Stealc,My tracker: saudakaccha[.]com/QuickFetch.exe
+2026-07-22 07:52,546315806d197b8abeb8cbf024001c993b3ce347650eef8629b1f9b568cb8d86,Remus,My tracker: saudakaccha[.]com/QuickFetch.exe
+2026-07-23 14:52,941839c9e6720789cfacbe9993db460b8033a1da421ef3abacd94b75d5c886b3,Remus,My tracker: saudakaccha[.]com/QuickFetch.exe
+2026-07-24 09:52,15aa295d5813222fa61a93353873700422c64da1580e91cee02681df566829cc,Remus,My tracker: saudakaccha[.]com/QuickFetch.exe
+2026-07-26 21:52,43095747bec46e0b016fe04caa8b447216e47eb788ad40e57f83fd2cd3b1d63a,Remus,My tracker: trueinggrik[.]com/QuickFetch.exe
+2026-07-26 21:52,7f9e2dc8918ea3f90d35ff18dd92963b81e331651d234d6373e269e036606762,Stealc,My tracker: uploadloop[.]com/bhatta.exe
+2026-07-27 06:53,6efdaa927a001c11938b482122966ee41e0feeb4aee221e137fdce58c49f2c5f,Stealc,My tracker: uploadloop[.]com/bhatta.exe
+2026-07-27 15:53,8cf7bbe8eb52f88bf5c7129b4923acff510275d5c47a38bf82667c102e6e8c9a,Lumma,My tracker: uploadloop[.]com/bhatta.exe
+2026-07-27 17:53,56cc93be915c0d59943d0bf3c91dc1956b0af95939b812679197d3607829713f,Lumma,My tracker: uploadloop[.]com/bhatta.exe
+2026-07-28 05:52,5043c52418d1e8c7e0ef50572965de2900e4bb092c88d15f6cbebe45f830bdc8,Remus,My tracker: trueinggrik[.]com/QuickFetch.exe
+2026-07-28 11:52,baf71232724f96eeac468eb71dba5e5af62cebdac9a3aa181ce234d8bdb2a748,Remus,My tracker: trueinggrik[.]com/QuickFetch.exe
+2026-07-28 11:52,00f41782b7ffda43f48a632433f8d70d2363600af03b02182009d72d825ec650,Lumma,My tracker: uploadloop[.]com/bhatta.exe
+2026-07-28 20:52,03dfc82a8c47cd17e2c443d5121b5a19c3355afd69ed08dee1210250f628282f,Stealc,My tracker: uploadloop[.]com/bhatta.exe
+2026-07-29 08:52,586b43c58f513ae9a476bf9d6e1614d616e80edc539279a03975fc68a81a496e,Lumma,My tracker: uploadloop[.]com/bhatta.exe
+2026-07-29 10:52,98d3876e0850a8a70afc220e945c24723b5ea973f187eacf23958acfa9df2e68,Lumma,My tracker: uploadloop[.]com/bhatta.exe
+2026-07-29 11:52,8a8857de50c2170ca7af40786168a6526e8190e297ec55e3d6a71fbfd21c3b17,Remus,My tracker: trueinggrik[.]com/QuickFetch.exe
+2026-07-29 18:52,5459c708a6b6a6bfbbc7e28b668fcbb1a18138abb758244fa15d74d3216dfa3a,Remus,My tracker: trueinggrik[.]com/QuickFetch.exe
+2026-07-29 18:52,fe315afcc80b75d67aa937c4234c5a54ea15b27652f6b3607b0289ac52228051,Stealc,My tracker: uploadloop[.]com/bhatta.exe
+2026-07-29 19:52,2fcaa054ede7ae263d4479c83e122bc124b2c78b768ad653eb4511a95360fd3f,Stealc,My tracker: uploadloop[.]com/bhatta.exe
+2026-07-29 20:52,a58cdd282196a800054eabccafbecbbf5a4eeb6a5a7a925353d7901dae0db9da,Stealc,My tracker: uploadloop[.]com/bhatta.exe
+2026-07-30 07:52,97d632037760b0b33cf3342ed948d24ea6ae4461214bd3b7c9c385885588b399,Stealc,My tracker: uploadloop[.]com/bhatta.exe
+2026-07-30 16:52,49b46e61efe06551f1d58edf4b33d275f32aab64978a826d4620f5340ac6fc2a,Remus,My tracker: trueinggrik[.]com/QuickFetch.exe
+2026-07-30 17:52,84e0669351cdf4ce4006082749c8810219134c1d332f2b226697c5ed00f3c04c,Stealc,My tracker: uploadloop[.]com/bhatta.exe
+2026-07-30 20:52,c7ba7ec8cb6953a25ab30fd3d9ec6c9422da9a9c9db8dad664667c5d4baa9a55,Stealc,My tracker: trueinggrik[.]com/QuickFetch.exe
+2026-07-31 08:52,878084164e9accf443fdf5a3e2a9cc99b08b4ae301112ec81b92e12b1bdae139,Stealc,My tracker: uploadloop[.]com/bhatta.exe
+2026-07-31 13:52,f67a176503343855c88d9aac1217277ee4e2badc5e56fe403e56ca30e144b266,Remus,My tracker: trueinggrik[.]com/QuickFetch.exe
+2026-07-31 16:52,7fd5f3ad0b3a152671dabe440ed5a5a05c640da4fe07a9caacb2f3a88d994596,Loader → Stealc + SalatStealer,My tracker: trueinggrik[.]com/QuickFetch.exe
+2026-08-01 10:52,e6d68f489e840cfd04b764b40adf3d41820d0c9d979d7af21edddc8295aaf1e2,Remus,My tracker: trueinggrik[.]com/QuickFetch.exe
+2026-08-01 14:52,c703f7c8a9719198f450e6e9f91df340f810a197ef44a24926212c18d70abc8a,Remus,My tracker: trueinggrik[.]com/QuickFetch.exe
+2026-08-02 07:52,077480d961420c8b53b68059ce2493a1318756c7f9b93e2242020740f98afe20,Remus,My tracker: trueinggrik[.]com/QuickFetch.exe
+2026-08-03 05:52,129917ed452c3eb6c19552d38ab4d2b4a741c35d8da76dd9b0313b868ef54c08,Remus,My tracker: trueinggrik[.]com/QuickFetch.exe
+2026-08-03 18:52,b6bc2fb4af89149d91c946ac7f7898b2831f2466545d2777b32a6edf0cc34b7f,Remus,My tracker: trueinggrik[.]com/QuickFetch.exe
+2026-08-03 21:52,a148576de8521852ceb7d46b3cc2ca68bb58e58b9727afe6761f313f7bb649b4,Stealc,My tracker: uploadloop[.]com/bhatta.exe
+2026-08-04 07:52,68b7954b54276825fad252e5fd80448caef7a47a2e283315ee133cab24aab9b4,Remus,My tracker: trueinggrik[.]com/QuickFetch.exe
+2026-08-04 17:52,34ba0747cd912e37af2273f6b2bbfb579a9b806713f344925a39f6da2c0847bb,Remus,My tracker: trueinggrik[.]com/QuickFetch.exe
+2026-08-05 09:52,847d8f4998d22fde37eb76f99b6d91012c42965b741fe2cec453ca5876cdf147,Remus,My tracker: trueinggrik[.]com/QuickFetch.exe
+2026-08-06 14:52,f3ef2636d9b60715c2ea7c032cfd20492b7701bfa72ed3652b2bc540760988a0,Remus,My tracker: trueinggrik[.]com/QuickFetch.exe
+2026-08-06 14:52,212199a413252df5ad9be87d8070083d74a9f3e7919b3c005db2ed7fe6793343,Stealc,My tracker: uploadloop[.]com/bhatta.exe
+2026-08-06 16:52,5c113804b804fb934afe84965e69a2bd912cef31203b2e4f367d8986b8783c93,Stealc,My tracker: uploadloop[.]com/bhatta.exe
+2026-08-06 20:52,2f029858b8ecca8fb6c156eb2d046a2463e8b67d356c1003e5567339681a71be,Remus,My tracker: uploadloop[.]com/bhatta.exe
+2026-08-07 06:52,55fd126063af89eb1c5639a56dcf365f2e817813a45758b3f12a18f12d5561d1,Remus,My tracker: trueinggrik[.]com/QuickFetch.exe
+2026-08-07 09:52,644667c869b560afdd523a5c2dae1e4a6753481f7b155df378cd59377e4b2b55,Remus,My tracker: uploadloop[.]com/bhatta.exe
+2026-08-07 17:52,7fe1c82d5a257a35d527e78f05d35592c015f0dd8de1956d1e7f02ca70462f4e,Stealc,My tracker: trueinggrik[.]com/QuickFetch.exe
+2026-08-07 19:52,ed71b72c1e0d19a627fea10181438779fb02bcfcd67870ce57e363a7c5168e94,Lumma,My tracker: trueinggrik[.]com/QuickFetch.exe
+2026-08-07 21:52,ddf8b517a8fed544e1adac815a5d85d4c917717449dd52d1354c03f599f05779,Stealc,My tracker: uploadloop[.]com/bhatta.exe
+2026-08-08 11:52,90eb16162aa7723a74dd8a1a8e49a3a659dd982afaf4abd7c93e455ec8cf8f99,Remus,My tracker: trueinggrik[.]com/QuickFetch.exe
+2026-08-08 18:53,ffc138fd06fc0104ac8e812b6d6c40635c58e0abdc31d251a78218940d12fa13,ACRStealer,My tracker: uploadloop[.]com/bhatta.exe
+2026-08-08 21:52,d05c5a998ee2b22bbe326ed96da8ee469de4f18786a278d2681eee9b4329bd1a,Stealc,My tracker: uploadloop[.]com/bhatta.exe
+2026-08-09 08:52,661cd950e95e26d00a28099a554f12e6f937774cd14f129777267d95762e4071,Remus,My tracker: trueinggrik[.]com/QuickFetch.exe
+2026-08-09 13:53,1a51a0bda4c9e0659b94221fe0001d55038ceb742767df9b49e6e610b8592ebe,Remus,My tracker: uploadloop[.]com/bhatta.exe
+2026-08-09 17:53,cfa7e41d09f3d4fa04300b72f0f71f6b8af79369de528eeaf03a813ee1636ee5,Remus,My tracker: trueinggrik[.]com/QuickFetch.exe
+2026-08-10 09:52,843b927de18b16ef40abb48067b6be80e4c63a9e9600342ca672bc75e84e7a48,Remus,My tracker: trueinggrik[.]com/QuickFetch.exe
+2026-08-10 17:52,721e28946f79f65e9722d27fdb6fb384a3fb747c82b4c8c2f9dffc0fdc6c0a49,Remus,My tracker: trueinggrik[.]com/QuickFetch.exe
+2026-08-10 18:52,7bd899846f7782027431f3a4f582b166f6944bbc4fdbd86aadd78c248c57f485,Remus,My tracker: trueinggrik[.]com/QuickFetch.exe
+2026-08-10 18:52,1d7be0eb2f6771b7a71b9eae3054eaa7a30467b68503c68ce29b50629e0b90c9,Stealc,My tracker: uploadloop[.]com/bhatta.exe
+2026-08-10 21:52,4153db289c9a3de57845890aadeec7951fcf5516fd39f25c6d8c3e42fc21f801,Stealc,My tracker: uploadloop[.]com/bhatta.exe
+2026-08-11 08:52,df4fc8e2c95c75e6cafedf284786dfda8915a17b2c7bb4cdd61aa6caba0e4cdc,Stealc,My tracker: uploadloop[.]com/bhatta.exe
+2026-08-11 12:52,2d6d7eb91a0244520c23bdc39e5bae2db67fd0156977936448748aac61d8802d,Remus,My tracker: uploadloop[.]com/bhatta.exe
+2026-08-11 21:27,ebebc96e841a785c39d0553a9ed6947cf6a801c09a531840c5ee72f4852aca84,Remus,My tracker: trueinggrik[.]com/QuickFetch.exe
+2026-08-12 08:52,197cee5dc3836a5c7eefd646e8b86ff40112a81fd5673e2fd03575706851344e,Remus,My tracker: uploadloop[.]com/bhatta.exe
+2026-08-12 09:52,bfce5b0c71ef1e46a4c6974182bb8c4ab955478ba216ab1a182593c41d9bd73b,Remus,My tracker: trueinggrik[.]com/QuickFetch.exe
+2026-08-12 13:52,9b4b2dab3b9591d7202085419b7e8e68edb5b528e30674ee580474501dff9fe5,Remus,My tracker: uploadloop[.]com/bhatta.exe
+2026-08-12 21:52,fcde17b95346c7a44de2de0ce663e5e9a4dc9af982e11b10538385892428748b,Stealc,My tracker: uploadloop[.]com/bhatta.exe
+2026-08-13 16:52,e42a50d1a7ccec59d2fbf6d9574b42d1d5714f33da719ec4356db15cec5e956d,Remus,My tracker: tattinamecheap[.]com/QuickFetch.exe
+2026-08-13 17:05,0f9709fa77503e8aa4f7c67099d6532b1dd34a52013b0bd469cd1eff43828e20,Stealc,My tracker: tattinamecheap[.]com/bhatta.exe
+2026-08-13 20:52,10860f45251d2825644787ec020213e4de453ee7b01676d3fa02e50af5e2d2e9,Remus,My tracker: tattinamecheap[.]com/QuickFetch.exe
+2026-08-14 08:52,cdcf6356e2b101544a660c16e672ec81a0be2523f5bbee9abc36ae47ec93c8ea,Remus,My tracker: tattinamecheap[.]com/QuickFetch.exe
+2026-08-15 06:52,580529f353d25341fb93ac3f616a58ad37ca8227866d0799e763191528878930,Remus,My tracker: tattinamecheap[.]com/QuickFetch.exe
+2026-08-15 13:52,5a4a0a529ae8c8ae85f1ea8017de76517b4d83f1c620a97c40b870ece19869f9,Remus,My tracker: tattinamecheap[.]com/bhatta.exe
+2026-08-15 22:52,4b00c7ebad267025b84e7b4d1c996eaefec34a065913d73ee0070b119217d1be,Remus,My tracker: tattinamecheap[.]com/QuickFetch.exe
+2026-08-17 02:52,af12a273133b646805713254ad2012c5708be375c9dd1a3b11b3c2dd5811bc8c,Remus,My tracker: tattinamecheap[.]com/bhatta.exe
+2026-08-17 08:52,480f2ddeaa596166f6a4a4334f797915f04c99fe233d51cc43b9b79a52464980,Remus,My tracker: tattinamecheap[.]com/QuickFetch.exe
+2026-08-17 21:52,4abbb9cb37b34ec498078496f17a7821b8271ae2e01f63e773a1feac994cd0f4,Remus,My tracker: tattinamecheap[.]com/QuickFetch.exe
+2026-08-18 08:52,a2797646777e379eb72fdd6f81ed1988216e191d7cee04e5b022d77d796886ea,Remus,My tracker: tattinamecheap[.]com/QuickFetch.exe
+2026-08-18 16:52,86d57ebab870af93c1501db0a6c3404636174d0d5b5bffa493f956d77631c321,Remus,My tracker: tattinamecheap[.]com/QuickFetch.exe
+2026-08-18 22:52,8910f0cb2eb97c3b1ced8b512bb34884a958ba7d81829841b2e60eb487157662,ACRStealer,My tracker: tattinamecheap[.]com/QuickFetch.exe
+2026-08-19 13:52,d3840bcd452fbd7df0083393d79e5848192231195a7242a018c0b8a991e3d3f8,Remus,My tracker: tattinamecheap[.]com/QuickFetch.exe
+2026-08-21,27b521e776ee083bfdadc58df6ea8220acb7b0c94340124a00b0c3783ab050af,Remus,URLhaus: tattinamecheap[.]com/QuickFetch.exe
+2026-08-22 05:52,91702decfaf0d0501941ec71e9d9db522fb293aab485a766a5a9f0ccde3d983d,Remus,My tracker: tattinamecheap[.]com/QuickFetch.exe
+2026-08-22 19:52,f48debf0e99b16130594458c82205af33785a97f7d3df4cfed7cd30acd266b2d,Remus,My tracker: tattinamecheap[.]com/QuickFetch.exe
+2026-08-24 06:52,b007e3f21dc382e21ffdc64e665444bc9494d1d67b82bc7ddf415ba2288af648,Remus,My tracker: tattinamecheap[.]com/QuickFetch.exe
+2026-08-24 18:52,f5b850be90148056aa4dcc36802479a73a2966a07e7e66562feeee013ed70de5,Remus,My tracker: tattinamecheap[.]com/QuickFetch.exe
+2026-08-25 18:52,c89fae311ab8968e63bb9ed41175b2aaae28c12db9f4b9bbc4d7ed08a5c6a752,Remus,My tracker: tattinamecheap[.]com/QuickFetch.exe
+2026-08-26,0e5424f3c4c5459f3fcb3c8b0cd121c4799f5274af8d01af1cbff78118c3bf7b,Remus,URLhaus: tattinamecheap[.]com/QuickFetch.exe
+2026-08-28 02:52,f7eb82050604926b372ed7df21b9df90aa970eb20daec5d75d492a427a56e0d3,Remus,My tracker: tattinamecheap[.]com/QuickFetch.exe
+2026-08-28 11:52,5d766bab63f8be7ae2e222402b364c18462ed545cc6898dbf9a0f32c289a90fa,WARDEN,My tracker: tattinamecheap[.]com/bhatta.exe
+2026-08-31 12:22,9574b67e909a3df2ab6a812c0851922640ecc49599dd576060a5931afd45516d,WARDEN,Same WARDEN panel task (Taskforce.exe) as stream payloads; VT first seen
+2026-09-02 18:45,4d92cc80444738bdc35598dbdb80f22bb13f156fa8fa39b52bd9bb53be4dfefa,WARDEN,Same WARDEN panel task (Taskforce.exe) as stream payloads; VT first seen
+2026-09-03 16:52,1c852cc5ab0847f57908869ad14b2c1385bec46a8377f67b779aada5a5d59dc0,WARDEN,My tracker: startvsgame[.]com/secondfast.exe
+2026-09-05 21:00,a3a9db156514fd1335e0c13421151ee57d1801c7bd56d936ac1b431e00401a9e,WARDEN,Same WARDEN panel task (Taskforce.exe) as stream payloads; VT first seen
+2026-09-06 02:50,b3fce7cbebc473094c1bc3eece9e1e1c1542f07692f65e73a9a1edc7f3fe00b7,WARDEN,Same WARDEN panel task (Taskforce.exe) as stream payloads; VT first seen
+2026-09-07 22:01,ab2c2dd37fdcfe1e7620a57f98c80bd063258bea145adc0cc6a0f8b1e24c6a8f,WARDEN,Microsoft post (3 Nov)
+2026-09-11 20:38,452a210bba4c8d08f7cb7733a816d7220a7fa570a469aea0a997cfc8b594b6a0,WARDEN,Microsoft post (3 Nov)
+2026-09-12 12:52,9da3fb0d1f8c3547f2ccb2ce8f853b640cbbfa5fb9b3cb64a662828c3447dccc,WARDEN,My tracker: startvsgame[.]com/secondfast.exe
+2026-09-13 17:52,55cd3d36fdcc58016a64398357b2c9724a060da9f0d09266e537a61ec9552e4f,ACRStealer + WARDEN,My tracker: startvsgame[.]com/secondfast.exe
+2026-09-14 20:52,6546bdb224efc722030e60a0eefba1b327094081218bcd6a597f581ab326643d,ACRStealer + WARDEN,My tracker: startvsgame[.]com/secondfast.exe
+2026-09-15 20:17,21306fc5716f95e252388f920314b42f1c8bcc7df67cb4d39da30217b96f4044,WARDEN,Microsoft post (3 Nov)
+2026-09-15 20:19,72750d32b440e9f2b6d05ff3d218a561a75d3d75fb976b461fa59897674a7f70,WARDEN,Microsoft post (3 Nov)
+2026-09-16 08:00,523fb81fae0c7beba7b5171243cc0dee7a4d04ae0483be9172eef2394a5a2152,WARDEN,Microsoft post (3 Nov)
+2026-09-17 19:15,006510ce1da2b7410376f0788c19e55616eb4bcc30072d25b7d0871dc32aa11c,WARDEN,Microsoft post (3 Nov)
+2026-09-18 21:52,d810964bd80eb052cd6bbf57b2401edcfe482ea1c1705216860ca8cc4251d83e,WARDEN,My tracker: fastsrunners[.]com/Firstrunner.exe
+2026-09-18 21:52,aea585dd6cf7e15867a826ef0c22aca50b6ef3563372682b7c6530b2d51b39c0,WARDEN,My tracker: fastsrunners[.]com/SecondRunner.exe
+2026-09-19 12:52,881cfbdf9bdd614ec1728059c6aaf9468b3471f38e03df234d0bf28ed1c1de15,WARDEN,My tracker: fastsrunners[.]com/Firstrunner.exe
+2026-09-19 16:52,7422a0b1437df8e16cb2f9a1ccc60e1334d7ce87442850c2d9130bd0df97fd3f,WARDEN,My tracker: fastsrunners[.]com/Firstrunner.exe
+2026-09-19 20:52,4cad94be31b0e46d4cca6ab6da8cca6a884c6a6c1c8d6c8dd8174f648cfb9ae2,WARDEN,My tracker: fastsrunners[.]com/Firstrunner.exe
+2026-09-20 08:52,29e495cf1a1ad3f7f684860570bb28dea9355e76923ed2d897de00cd28030725,WARDEN,My tracker: fastsrunners[.]com/Firstrunner.exe
+2026-09-20 15:52,795f9caf051b0d3e6199e78fd5af4f92b13ea5bbdeba9d7e9aa58dddf1e8433e,Loader → WARDEN + SalatStealer,My tracker: fastsrunners[.]com/Firstrunner.exe
+2026-09-20 17:52,a17e6c2b1d18c0efb5b012a31a5a0c5f969349a8480d56def9cc5c8bcc3ddd5b,WARDEN,My tracker: fastsrunners[.]com/SecondRunner.exe
+2026-09-21 06:52,5970ebab2e3a68c44434502304dfc4e178b086af975b500bb6bd5f6b47a46a97,WARDEN,My tracker: fastsrunners[.]com/SecondRunner.exe
+2026-09-21 07:52,e11ed03f36abf2caa2a89ede0f2e3e909aad4177fa474565e0177b922ef7fd9c,WARDEN,My tracker: fastsrunners[.]com/Firstrunner.exe
+2026-09-22 12:52,9886ead36fe363f34572173ab14b5833b75a4d4727ef41b02667cea04e7401a8,WARDEN,My tracker: fastsrunners[.]com/Firstrunner.exe
+2026-09-22 12:52,273fe8743a0deb9e051e9a2aad3f919813767ce0fb4b58be72b1b22a1a4fead2,Loader → WARDEN + SalatStealer,My tracker: fastsrunners[.]com/SecondRunner.exe
+2026-09-22 16:52,eab66068a0c4a186f71481daf998e42257497e2981e5163e4c1369ef0cf8261e,WARDEN,My tracker: fastsrunners[.]com/SecondRunner.exe
+2026-09-23 19:52,4e4aed1bf696fda2e50e63aaa99c1995a8c2da88c2ba2eaf770189d29e6f1ec0,Stealc,My tracker: fastsrunners[.]com/Firstrunner.exe
+2026-09-23 19:52,672dfbd3653ee6406d24117b942ae928deaf18006238fcb3a96fb86e28775aaf,WARDEN,My tracker: fastsrunners[.]com/SecondRunner.exe
+2026-09-23 21:52,3e22d606861955ef829cc9f5a2ee4e3b1c20e16cabe77973f26542e02bd7415d,WARDEN,My tracker: fastsrunners[.]com/SecondRunner.exe
+2026-09-24,b641e7d6d757a5b898c97a3b0482cf2257646e67a6aeaf5ffcebce1a7d5f1565,WARDEN,URLhaus: fastsrunners[.]com/SecondRunner.exe
+2026-09-25,63bbccfcd5235a91bedd2c5640d7f4528a712813062db33431811149fe2b8afe,Stealc,URLhaus: fastsrunners[.]com/SecondRunner.exe
+2026-09-25 13:54,61aeb827251d692cb38c99cd8627ed501f8f89642322c596222cca63652ed26f,Stealc,My tracker: fastsrunners[.]com/Firstrunner.exe
+2026-09-25 13:55,e15fb2adb1e7ce84b79ec511725abd2565274811d8d9c9bf6a689f90b9b7dce1,ACRStealer,My tracker: fastsrunners[.]com/SecondRunner.exe
+2026-09-25 18:52,db82650acb0a629ca9b898d9d98fc0554c87018f0d2c780f2340faf148de638a,Loader → WARDEN + SalatStealer,My tracker: fastsrunners[.]com/SecondRunner.exe
+2026-09-26 10:52,146d14867b448876ca823c0902ee4a3689282d0a4b5b9df15633d85c9f4c782f,ACRStealer,My tracker: fastsrunners[.]com/SecondRunner.exe
+2026-09-26 18:52,0c9095b7d735adec5f871170704fa9869140b1bd0aa4f1449b2bcfba420c4571,WARDEN,My tracker: fastsrunners[.]com/Firstrunner.exe
+2026-09-26 20:52,d12968c99af8b54320593d5574e160856112c442ec7a39fb55672f3849bddb87,Loader → WARDEN + SalatStealer,My tracker: fastsrunners[.]com/Firstrunner.exe
+2026-09-27 12:52,9a8a4a6b3fddb1f9610a62163495293df8f3625bb2b92ed2c43c3f100908fac0,WARDEN,My tracker: fastsrunners[.]com/SecondRunner.exe
+2026-10-01 19:52,d503855e73d729b687c9f3a18d686ecc40488a3f6d91a67e2d0b377b4554783c,WARDEN,My tracker: oldisgoldgameis[.]com/newisbest.exe
+2026-10-02 04:53,2dda0c1d9f63287c19663780ba88e731b4530568a65d5886cfc6a416d805926e,WARDEN,My tracker: oldisgoldgameis[.]com/newisbest.exe
+2026-10-02 16:53,ba89fb2458a9e944389e7311eefb0c1da3e3d9032484b835c5064ae78ecfd11d,WARDEN,My tracker: oldisgoldgameis[.]com/newisbest.exe
+2026-10-03 10:52,2884813cf72116261b67a062b73c876443d35e223289665ab4354a2d55d13338,WARDEN,My tracker: oldisgoldgameis[.]com/newisbest.exe
+2026-10-03 17:52,7172334b79d574eb98ab1d58d12754a589d53cfeae4b8c06d574dc53171d2c59,WARDEN,My tracker: oldisgoldgameis[.]com/newisbest.exe
+2026-10-03 19:52,a74d30158222144dce44e62ab89a5bb3d0879eb5ce87ef5503b1bdd7bbce19ad,WARDEN,My tracker: oldisgoldgameis[.]com/newisbest.exe
+2026-10-04 14:52,8733a3c3b6ead1ea724bf6e7ccf6e231e570ddf25611391ad6fc0b6674eee4ef,WARDEN,My tracker: oldisgoldgameis[.]com/newisbest.exe
+2026-10-05 17:52,c60a8b74c2f1cab1c4848310d98ea7e2d56cbb816790908b775c554bc500a679,WARDEN,My tracker: oldisgoldgameis[.]com/newisbest.exe
+2026-10-06 13:52,ca5b62520e1452a26b3c83357d36bf0b3bf88db37a0bc8050062be4bd0851a16,QuirkyLoader,My tracker: oldisgoldgameis[.]com/newisbest.exe
+2026-10-07 13:52,9da21861c2bb7ca53348bb73c884a73456288acf3b5922963acf42efc7eec0ac,WARDEN,My tracker: oldisgoldgameis[.]com/newisbest.exe
+2026-10-07 17:52,ec6ca0644090c3dcb211897e5747f57dc7d947209f52a63fc09f8d44f0c558be,WARDEN,My tracker: oldisgoldgameis[.]com/newisbest.exe
+2026-10-08 20:19,448b653511a12b85616230b744e0c270a28593b2eff222ab432f0a077ad3e328,XMRig,My tracker: oldisgoldgameis[.]com/OurNew.exe
+2026-10-08 20:52,fc2339538b89590367cbbef2fbd3534a6ba5574d239e28a7099bfdc6c35a25df,WARDEN,My tracker: oldisgoldgameis[.]com/newisbest.exe
+2026-10-11 14:52,f29e313be657a7817a885f90eeaee76092203509a5ad802070bd8a5b1a61e346,Stealc,My tracker: oldisgoldgameis[.]com/newisbest.exe
+2026-10-11 14:52,3a5522c01ac82f82a1106026e39a798bb9fa404a132fe55417279ba456ecec57,Stealc + WARDEN,My tracker: oldisgoldgameis[.]com/OurNew.exe
+2026-10-11 16:52,d5a8157be3b6069a336087b0611e266ddfcd062d5c2674bc8f16d754ea017169,WARDEN,My tracker: oldisgoldgameis[.]com/newisbest.exe
+2026-10-13 18:17,a16051a12512942c311bbaa96fb31bbe1fe56568ef879d238395d498cdbd2f2d,WARDEN,My tracker: firstalwayshere[.]com/newisbest.exe
+2026-10-15 05:52,09d980d295bc92df536ea2e2d6b37fb8eda7b1ea87a05bd97415c8d6dbe40bd2,Stealc,My tracker: firstalwayshere[.]com/newisbest.exe
+2026-10-15 07:52,3874acb3e5c6f472da7df4ed3dd354c882ada48dd7838ec6c54ef2628d204389,WARDEN,My tracker: firstalwayshere[.]com/newisbest.exe
+2026-10-17 17:52,43c1f0aeb8cc273e2d1a5cb112b540899b32444b42412f38991f68ec9c11d865,WARDEN,My tracker: firstalwayshere[.]com/newisbest.exe
+2026-10-18 13:52,581458c342c59798f1b57aa7724a1dabdff74ee0fe03a641a03dbecef2b6ea3d,WARDEN,My tracker: firstalwayshere[.]com/newisbest.exe
+2026-10-18 13:52,9997c70688de540c95aaca75be8fccf9ef95c40e5e136659687ff0ed334599cb,Stealc,My tracker: firstalwayshere[.]com/OurNew.exe
+2026-10-19 17:52,4bd12f2c7174222168115884101bf55770a6e7bcb2e5a2b55a7b98c8b8a5ebe1,WARDEN,My tracker: firstalwayshere[.]com/newisbest.exe
+2026-10-19 17:52,bf5d23c15f1020f587b3109b32ad6c008175052bc92810a14ae10168ac0de13d,Stealc,My tracker: firstalwayshere[.]com/OurNew.exe
+2026-10-20 14:52,f33d741507b7debf0faa5610f1e7637b6ca9594be82444bc3e065c1c6b13d8b0,WARDEN,My tracker: firstalwayshere[.]com/newisbest.exe
+2026-10-21 09:52,abc0775730eb03189deef0e6f23b69235ea2ffa53961b3b11f0975c4fc9b5341,WARDEN,My tracker: firstalwayshere[.]com/newisbest.exe
+2026-10-21 10:52,d820e227c50487ef9269b6d7a2827fed641e304632a8354224a58d12f7fefae4,WARDEN,My tracker: firstalwayshere[.]com/newisbest.exe
+2026-10-21 10:52,29d56f4fdde8efbb4486e338f08c65e2e3dabd0d7a13a722d4d9c7b6784eb596,Stealc,My tracker: firstalwayshere[.]com/OurNew.exe
+2026-10-21 20:52,824d9739c33b914b6a6991c25062bc2cb1acc2800c2cd78ba6ff512249dba1cf,WARDEN,My tracker: firstalwayshere[.]com/newisbest.exe
+2026-10-21 20:52,b0bb69f3dd14037cdae8513f2a35b1ab8c1a8ec6d4becb46ad9342584a73368b,Stealc,My tracker: firstalwayshere[.]com/OurNew.exe
+2026-10-25 00:52,f19355620754c842dd19e57d0b71f27e4c508d51c2f4b1a28f40db3e33cd7d5c,WARDEN,My tracker: firstalwayshere[.]com/newisbest.exe
+2026-10-25 16:52,b973e9eafb1815a010e3ab924ad4b7a1967fa9b609268f226a3b3912276d2960,WARDEN,My tracker: firstalwayshere[.]com/newisbest.exe
+2026-10-25 16:52,baaadd859d1ab4142442003a80681dfa8ac306038de626f383e0110fd656c3b4,Stealc,My tracker: firstalwayshere[.]com/OurNew.exe
+2026-10-25 18:52,f36ede1998e1fd0817587299169cb0ed37ef92f0443498660061d711827a6c83,WARDEN,My tracker: firstalwayshere[.]com/newisbest.exe
+2026-10-25 18:52,83a8639bcc89feb2b1cb1a2c39e642a4b06c5bcf97da8c4ad2c0f1f2cd2e2d33,Stealc,My tracker: firstalwayshere[.]com/OurNew.exe
+2026-10-26 14:52,fba2185a8b568f221275b5a688e4d70c63ff6f37bfd8dcd06d0428b5780abb9d,WARDEN,My tracker: firstalwayshere[.]com/newisbest.exe
+2026-10-26 16:52,f59012e49f2e8fd657a11cf2008fe74ca289d189552e29cdc3d1078956ad0d31,Stealc,My tracker: firstalwayshere[.]com/OurNew.exe
+2026-10-26 18:52,09183c07bf99667be170cd9759d7ea7fd14ac9b132336633e7ff51da02d28535,Stealc,My tracker: firstalwayshere[.]com/OurNew.exe
+2026-10-27 16:52,a1ee29422bc3dbc934431d9aafef188691a7873328f83571367b545aa2470617,WARDEN,My tracker: firstalwayshere[.]com/newisbest.exe
+2026-10-27 16:52,655d159778124a3e86adaa7fb139de2c107b9936f2d719b54756de98b8135deb,Stealc,My tracker: firstalwayshere[.]com/OurNew.exe
+2026-10-28 10:52,85f4f49e3cd164c59e9e5ebcb0a87d952654414ac3381ee622d39e6160bc9d5b,Remus,My tracker: firstalwayshere[.]com/OurNew.exe
+2026-10-31 20:52,e3b3d631cba7f3ff41d6dcc207a52bc84e096facec79953684849564d85d40e3,WARDEN,My tracker: firstalwayshere[.]com/newisbest.exe
+2026-10-31 20:52,42b9001bc3cba3459607da359512d20adf4453f74d7ed793d39d77be465ee9c2,Stealc,My tracker: firstalwayshere[.]com/OurNew.exe
+2026-11-01 11:52,3d9f64fa18bbd1e32722ffa60e7199c85f01ff879002171afc1bf2d75daf810f,WARDEN,My tracker: firstalwayshere[.]com/newisbest.exe
+2026-11-01 15:52,25928c53e885ea5b06beaf9b3e55fba0f52294eb2e9f549bd870e32a7095bf0f,Stealc,My tracker: firstalwayshere[.]com/OurNew.exe
+2026-11-01 16:52,0cd3831c03b81c43767a70a18a03a4eb6a140f678dc808b586a4a689b707f092,WARDEN,My tracker: firstalwayshere[.]com/newisbest.exe
+2026-11-01 16:52,6b1e7396de3a881485722b6c13080dc08741f8fa5d138e77a92cac769793afb4,Stealc,My tracker: firstalwayshere[.]com/OurNew.exe
+2026-11-03 06:51,de50f5ae2931b7bddd1e1d330a92e1c64babb2b5a5c21e728aba391671a50b45,WARDEN,My tracker: firstalwayshere[.]com/newisbest.exe
+2026-11-04 23:52,666ea03c59ff4b9c74308c8b6349fa155f3cb6aa328c572f8e295a5fd8ae92e1,WARDEN,My tracker: firstalwayshere[.]com/newisbest.exe
+2026-11-04 23:52,1dc348a7bedc0fc8ea861326c720cc77cb345b3fe2e72588e78bbcacbe1dd89d,Stealc,My tracker: firstalwayshere[.]com/OurNew.exe
+2026-11-06 18:52,8daefdb6f8326463fb02c5e15dde9a677c7815bd731b36998df8162871c838ae,Stealc,VirusTotal name: ournew.exe
+2026-11-07 15:52,33845c167279edd20f0ab83949010237ce992fa39213146eaf5cdba00ecad432,WARDEN,My tracker: firstalwayshere[.]com/newisbest.exe
+2026-11-07 15:52,0d3c25a7842f86f9fe36aaf59b9800301d8e73349fda54f93b6bc82d84700f9f,Stealc,My tracker: firstalwayshere[.]com/OurNew.exe
+2026-11-07 18:52,1c41f821d13c427d8d1582e1b40717514d618f322d4d2ca8210ae536f03dc4e6,Stealc,My tracker: firstalwayshere[.]com/OurNew.exe
+2026-11-08 05:52,02b09e545708386533e7cc40073bd3b0d3ca36742b0df06e67a9ad64e6069f1e,WARDEN,My tracker: firstalwayshere[.]com/newisbest.exe
+2026-11-08 06:52,29aacb2efe28d3a4354a3d52a12ecc1ae77146f32abbbd3f718c574ed306bfaa,Stealc,My tracker: firstalwayshere[.]com/OurNew.exe
+2026-11-08 11:52,b139ad03c7f1b95d303b00fb0264897e551f5350fba7fe84a8a75569cbb3d33c,Stealc,My tracker: firstalwayshere[.]com/OurNew.exe
+2026-11-09 16:08,44a28037946bcd03791477bd243752077fd256873132016e449784a5c27eb1a4,Remus + WARDEN,My tracker: coinworknew[.]com/newisbest.exe
+2026-11-09 16:09,a8bee87b92ef1e1ecc91dc54b7b39d27eab636239a2a1e1c0d40ab2e38934f18,XMRig,My tracker: coinworknew[.]com/OurNew.exe
+2026-11-10,a92f2d3dc8ca44a3aa1be1fdf21bfa19728e2394a9dc8f134d92facdfd1107af,XMRig,URLhaus: coinworknew[.]com/OurNew.exe

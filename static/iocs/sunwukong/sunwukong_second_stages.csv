@@ -1,0 +1,141 @@
+second_stage_group,download_url,parent_sha256,parent_family,parent_first_seen,drop_sha256
+CountLoader,fiinterchillers.com/wp-content/uploads/mgwjm.exe (ACRStealer -> CountLoader snconor.vg),89b1b3c8ccdca7046fe30361f1fd9e70bd501daea2a28988ffa028c3428c680b,Remus,2026-05-15 20:37,a5f67b24c532efdd34cfa422470d5c5bb090dfcba62026bcf1e0c655de049b2b
+CountLoader,titanwall.vg,644667c869b560afdd523a5c2dae1e4a6753481f7b155df378cd59377e4b2b55,Remus,2026-08-07 09:52,36f4c72c0bfa37b52ca053b008e6d1020b8fdd0442cf0d1466a0affc1b521a15
+CountLoader,titanwall.vg,cfa7e41d09f3d4fa04300b72f0f71f6b8af79369de528eeaf03a813ee1636ee5,Remus,2026-08-09 17:53,36f4c72c0bfa37b52ca053b008e6d1020b8fdd0442cf0d1466a0affc1b521a15
+CountLoader,titanwall.vg,7bd899846f7782027431f3a4f582b166f6944bbc4fdbd86aadd78c248c57f485,Remus,2026-08-10 18:52,36f4c72c0bfa37b52ca053b008e6d1020b8fdd0442cf0d1466a0affc1b521a15
+CountLoader,titanwall.vg,bfce5b0c71ef1e46a4c6974182bb8c4ab955478ba216ab1a182593c41d9bd73b,Remus,2026-08-12 09:52,36f4c72c0bfa37b52ca053b008e6d1020b8fdd0442cf0d1466a0affc1b521a15
+CountLoader,titanwall.vg,580529f353d25341fb93ac3f616a58ad37ca8227866d0799e763191528878930,Remus,2026-08-15 06:52,36f4c72c0bfa37b52ca053b008e6d1020b8fdd0442cf0d1466a0affc1b521a15
+CountLoader,titanwall.vg,af12a273133b646805713254ad2012c5708be375c9dd1a3b11b3c2dd5811bc8c,Remus,2026-08-17 02:52,36f4c72c0bfa37b52ca053b008e6d1020b8fdd0442cf0d1466a0affc1b521a15
+CountLoader,titanwall.vg,86d57ebab870af93c1501db0a6c3404636174d0d5b5bffa493f956d77631c321,Remus,2026-08-18 16:52,36f4c72c0bfa37b52ca053b008e6d1020b8fdd0442cf0d1466a0affc1b521a15
+Other stealers,https://www.dropbox.com/scl/fi/pvm24r5qipvpup5092mdt/GatewayUncertainty.exe?rlkey=cbc6xumhly5fb6wnaxpjc782c&st=h5o36qj6&dl=1,fe315afcc80b75d67aa937c4234c5a54ea15b27652f6b3607b0289ac52228051,Stealc,2026-07-29 18:52,
+Other stealers,www.dropbox.com/scl/fi/pvm24r5qipvpup5092mdt/gatewayuncertainty.exe?rlkey=cbc6xumhly5fb6wnaxpjc782c&st=h5o36qj6&dl=1,fe315afcc80b75d67aa937c4234c5a54ea15b27652f6b3607b0289ac52228051,Stealc,2026-07-29 18:52,9d0690fac5168a38b4dfc77289e53ffbb1b87219b27390a5d4a11e303c307823
+Other stealers,https://www.dropbox.com/scl/fi/sn012nxp27w6qo00n25mg/ClarkDemonstrated.exe?rlkey=phcpznwjhk1jjn0v4jojszjvq&st=tf43poyx&dl=1,a58cdd282196a800054eabccafbecbbf5a4eeb6a5a7a925353d7901dae0db9da,Stealc,2026-07-29 20:52,
+Other stealers,www.dropbox.com/scl/fi/sn012nxp27w6qo00n25mg/clarkdemonstrated.exe?rlkey=phcpznwjhk1jjn0v4jojszjvq&st=tf43poyx&dl=1,a58cdd282196a800054eabccafbecbbf5a4eeb6a5a7a925353d7901dae0db9da,Stealc,2026-07-29 20:52,8a46d5ea2d20041fc3f1f2f9ab60e46247f96acac0677e66255cd563eda1c4b3
+Other,https://www.dropbox.com/scl/fi/u3a8z1yemlp8gm0lfijb4/test123.exe?rlkey=wsyvjfpqwk435mp1lvdf66jyo&st=mtloxgbq&dl=1,1d7be0eb2f6771b7a71b9eae3054eaa7a30467b68503c68ce29b50629e0b90c9,Stealc,2026-08-10 18:52,
+Other,https://www.dropbox.com/scl/fi/5xtg3d8f91b5sw21i4h71/msvcp140-4.exe?rlkey=p33lf52wzej61fwbqsoz66v6i&st=z8s9w4rp&dl=1,9997c70688de540c95aaca75be8fccf9ef95c40e5e136659687ff0ed334599cb,Stealc,2026-10-18 13:52,
+Other,https://www.dropbox.com/scl/fi/30lxn87opy1b4vq1vtj5e/vcruntime140-3.exe?rlkey=qf6eq2py9t1ymn3jormwyu47u&st=2rxxweve&dl=1,9997c70688de540c95aaca75be8fccf9ef95c40e5e136659687ff0ed334599cb,Stealc,2026-10-18 13:52,
+Other,https://www.dropbox.com/scl/fi/6okb0ogtnsjcpoj8dmtvh/vcruntime140-11.exe?rlkey=72nlhlvb28bqw78kw5pejnc5d&st=1eiadlqs&dl=1,bf5d23c15f1020f587b3109b32ad6c008175052bc92810a14ae10168ac0de13d,Stealc,2026-10-19 17:52,
+Other,https://www.dropbox.com/scl/fi/10m74xv2vpjkw4bqpdp8e/vcruntime140-14.exe?rlkey=20yfoa15htw3gai8vvhue6wp0&st=s8z74rkg&dl=1,bf5d23c15f1020f587b3109b32ad6c008175052bc92810a14ae10168ac0de13d,Stealc,2026-10-19 17:52,
+Other,https://www.dropbox.com/scl/fi/oklgb85c1nqkc4cypdbb2/vcomp140-12.exe?rlkey=58p3jtx0p0bgypj4ghyfogvgh&st=r75vk1z9&dl=1,bf5d23c15f1020f587b3109b32ad6c008175052bc92810a14ae10168ac0de13d,Stealc,2026-10-19 17:52,
+Other,https://www.dropbox.com/scl/fi/s3awj5zvgj8s33mems2ob/msvcp140.exe?rlkey=sbjaxqaoti75h2p4uv86frv2p&st=57ru6g82&dl=1,29d56f4fdde8efbb4486e338f08c65e2e3dabd0d7a13a722d4d9c7b6784eb596,Stealc,2026-10-21 10:52,
+Other,https://www.dropbox.com/scl/fi/qb38g9ddxcjjh2bxtu2jx/vcomp140.exe?rlkey=ds1aeh469npa4rj1wvn4r4i38&st=04u6j9wr&dl=1,29d56f4fdde8efbb4486e338f08c65e2e3dabd0d7a13a722d4d9c7b6784eb596,Stealc,2026-10-21 10:52,
+Other,https://www.dropbox.com/scl/fi/zfql3nb59zs2lfs91k0je/ucrtbase.exe?rlkey=i90rxhk00bnxmkdzc4hxkvz1e&st=0y36qetx&dl=1,baaadd859d1ab4142442003a80681dfa8ac306038de626f383e0110fd656c3b4,Stealc,2026-10-25 16:52,
+Other,https://www.dropbox.com/scl/fi/3ci5bcxrkiie2evzdc42p/ucrtbase.exe?rlkey=n373izc9r0kbp7opjein42c38&st=cfe80z9u&dl=1,f59012e49f2e8fd657a11cf2008fe74ca289d189552e29cdc3d1078956ad0d31,Stealc,2026-10-26 16:52,
+Other,https://www.dropbox.com/scl/fi/3ci5bcxrkiie2evzdc42p/ucrtbase.exe?rlkey=n373izc9r0kbp7opjein42c38&st=cfe80z9u&dl=1,09183c07bf99667be170cd9759d7ea7fd14ac9b132336633e7ff51da02d28535,Stealc,2026-10-26 18:52,
+Other,https://www.dropbox.com/scl/fi/x29fhpddxxetnuh7pdzem/msvcp140.exe?rlkey=xu2ett8313tnmc9mvqe2d99ki&st=qxiq1je9&dl=1,655d159778124a3e86adaa7fb139de2c107b9936f2d719b54756de98b8135deb,Stealc,2026-10-27 16:52,
+Other,www.dropbox.com/scl/fi/jxwcnras3gh2zmgjg46w1/vcomp140.exe?rlkey=2dpagy74bcib1ikh6j7boznbu&st=w62ldd9w&dl=1,85f4f49e3cd164c59e9e5ebcb0a87d952654414ac3381ee622d39e6160bc9d5b,Remus,2026-10-28 10:52,5795fe674d0f9759cdfc26217924dcbdcf37f23a78131bce6d92b3398f608d0d
+Other,www.dropbox.com/scl/fi/gzxivggedj0v2ah6go0v7/main2_crypted.exe?rlkey=p1dwyltdg1axjmmvykdyn0n7t&st=lsphx89w&dl=1,1dc348a7bedc0fc8ea861326c720cc77cb345b3fe2e72588e78bbcacbe1dd89d,Stealc,2026-11-04 23:52,ead0b4114887f8b79a888336e1cd67b7f99e5aa5f46cf681bd5d7f88d9022415
+Other,www.dropbox.com/scl/fi/9t6kcp9d081exya5u71si/dropper.exe?rlkey=9sqtjifyfli1ebpt90o5fo4n3&st=cjvg2y4p&dl=1,1dc348a7bedc0fc8ea861326c720cc77cb345b3fe2e72588e78bbcacbe1dd89d,Stealc,2026-11-04 23:52,a3a6c802f50a8da181ef46f97c9fd05187aff416c46598351fbd30b254f37d74
+Other,https://www.dropbox.com/scl/fi/347jn50136pls5ccraabq/main2_crypted.exe?rlkey=2el7cm3w8dlqrc1p6to29osd1&st=49h0et66&dl=1,1dc348a7bedc0fc8ea861326c720cc77cb345b3fe2e72588e78bbcacbe1dd89d,Stealc,2026-11-04 23:52,
+Other,www.dropbox.com/scl/fi/347jn50136pls5ccraabq/main2_crypted.exe?rlkey=2el7cm3w8dlqrc1p6to29osd1&st=49h0et66&dl=1,1dc348a7bedc0fc8ea861326c720cc77cb345b3fe2e72588e78bbcacbe1dd89d,Stealc,2026-11-04 23:52,fe005e64780077d6a34da8067819535f6c9e9d77e27efe70bb783c5d6b444519
+Other,https://www.dropbox.com/scl/fi/jshsxns9cn3kdq71ouzg0/main1.exe?rlkey=14om6gc6p51mr6g83tzuf5ahr&st=2hslh3oq&dl=1,0d3c25a7842f86f9fe36aaf59b9800301d8e73349fda54f93b6bc82d84700f9f,Stealc,2026-11-07 15:52,
+Other,https://www.dropbox.com/scl/fi/bzuv8ythuqnnbwmyv5i6f/main1.exe?rlkey=tbgnmwjyp879bzqkha254n3cs&st=3r81cb3d&dl=1,1c41f821d13c427d8d1582e1b40717514d618f322d4d2ca8210ae536f03dc4e6,Stealc,2026-11-07 18:52,
+Other,https://www.dropbox.com/scl/fi/bzuv8ythuqnnbwmyv5i6f/main1.exe?rlkey=tbgnmwjyp879bzqkha254n3cs&st=3r81cb3d&dl=1,29aacb2efe28d3a4354a3d52a12ecc1ae77146f32abbbd3f718c574ed306bfaa,Stealc,2026-11-08 06:52,
+GhostSocks,radiosanducito.uy/tmp/agrello.exe,325a7645cf76073677f96010aa2414777f7619755acc1a2d5519462ccd8e5bf5,Lumma,2026-01-24 15:31,0b12a1e35c4d8464ba592c140726330cded2375cc975cd536e439edefdf9727b
+GhostSocks,radiosanducito.uy/tmp/agrello.exe,4a58cddf58435367ded0958fe806f3ad68efee97a2a4c152e3b9c081f5993ce5,Lumma,2026-01-25 14:29,0b12a1e35c4d8464ba592c140726330cded2375cc975cd536e439edefdf9727b
+Miners,github.com/googchr/autoexe/releases/download/latest/chrome1.exe,e15fb2adb1e7ce84b79ec511725abd2565274811d8d9c9bf6a689f90b9b7dce1,ACRStealer,2026-09-25 13:55,d5c33f17716a15178ec2bbe0e30271ed4b6652391a8ed085677ef2ad79864728
+Miners,https://github.com/googchr/autoexe/releases/download/latest/google1.exe,e15fb2adb1e7ce84b79ec511725abd2565274811d8d9c9bf6a689f90b9b7dce1,ACRStealer,2026-09-25 13:55,
+Miners,github.com/googchr/autoexe/releases/download/latest/google1.exe,e15fb2adb1e7ce84b79ec511725abd2565274811d8d9c9bf6a689f90b9b7dce1,ACRStealer,2026-09-25 13:55,f684c35a999317a0bcedfa8ff17f5ec653b00b97a5ae7befe50578c679c3dd82
+Miners,https://cryptpeer.com/google.exe,9a8a4a6b3fddb1f9610a62163495293df8f3625bb2b92ed2c43c3f100908fac0,WARDEN,2026-09-27 12:52,
+Miners,https://cryptpeer.com/Chrome.exe,9a8a4a6b3fddb1f9610a62163495293df8f3625bb2b92ed2c43c3f100908fac0,WARDEN,2026-09-27 12:52,
+Miners,https://filezilla.cc/serverpython86.exe,3a5522c01ac82f82a1106026e39a798bb9fa404a132fe55417279ba456ecec57,Stealc + WARDEN,2026-10-11 14:52,
+Miners,filezilla.cc/serverpython86.cc,a16051a12512942c311bbaa96fb31bbe1fe56568ef879d238395d498cdbd2f2d,WARDEN,2026-10-13 18:17,bcb226ad5cf776ae7d3f6c572c9dc7f7d074d0d801adbf54153cc87f41d06db5
+Miners,191.217.210.94/centermsi_drive11.164.10.exe,4bd12f2c7174222168115884101bf55770a6e7bcb2e5a2b55a7b98c8b8a5ebe1,WARDEN,2026-10-19 17:52,9c3a760765258f5e7802e828af6d5b88d69eee4bfc497e741d1bc4d80738242b
+Miners,191.217.210.94/centermsi_drive11.164.10.exe,f33d741507b7debf0faa5610f1e7637b6ca9594be82444bc3e065c1c6b13d8b0,WARDEN,2026-10-20 14:52,9c3a760765258f5e7802e828af6d5b88d69eee4bfc497e741d1bc4d80738242b
+Miners,http://191.217.210.95:8080/AMD_radeonSoftware_adrenaline.122.75.11.exe,abc0775730eb03189deef0e6f23b69235ea2ffa53961b3b11f0975c4fc9b5341,WARDEN,2026-10-21 09:52,
+Miners,http://191.217.210.95:8080/AMD_radeonSoftware_adrenaline.122.75.11.exe,d820e227c50487ef9269b6d7a2827fed641e304632a8354224a58d12f7fefae4,WARDEN,2026-10-21 10:52,
+Miners,191.217.210.95:8080/1tag/centermsi_drive11.164.10.exe,824d9739c33b914b6a6991c25062bc2cb1acc2800c2cd78ba6ff512249dba1cf,WARDEN,2026-10-21 20:52,a84568d291f3ab3e2862c875d57657236258fa591ae251f379c23263885ead4b
+Miners,191.217.210.95:8080/2210/intelrms_service112.90.988.exe,f19355620754c842dd19e57d0b71f27e4c508d51c2f4b1a28f40db3e33cd7d5c,WARDEN,2026-10-25 00:52,6c9c45fbe531f5a89190a1b6ddf674edb4aa2d1b53e215e237b78ab7cd7bfb8b
+Miners,http://191.217.210.95:8080/2310/IntelRMS_service112.90.988.exe,f36ede1998e1fd0817587299169cb0ed37ef92f0443498660061d711827a6c83,WARDEN,2026-10-25 18:52,
+Miners,191.217.210.95:8080/mainet/intelrms_service112.90.988.exe,a1ee29422bc3dbc934431d9aafef188691a7873328f83571367b545aa2470617,WARDEN,2026-10-27 16:52,806351b3460f58bd7a3a4f939ab78f8faa076fffa38628fb516b9716394e62f6
+Miners,https://cloudflare.gd/pyservice64.exe,e3b3d631cba7f3ff41d6dcc207a52bc84e096facec79953684849564d85d40e3,WARDEN,2026-10-31 20:52,
+Miners,cloudflare.gd/pyservice64.exe,e3b3d631cba7f3ff41d6dcc207a52bc84e096facec79953684849564d85d40e3,WARDEN,2026-10-31 20:52,ba4ee6ce0b34b33d2b9494f45ef059e7360dcf783240674ca06a61e352667908
+Miners,https://cloudflare.gd/pyservice92.exe,3d9f64fa18bbd1e32722ffa60e7199c85f01ff879002171afc1bf2d75daf810f,WARDEN,2026-11-01 11:52,
+Miners,https://cloudflare.gd/pyservice92.exe,0cd3831c03b81c43767a70a18a03a4eb6a140f678dc808b586a4a689b707f092,WARDEN,2026-11-01 16:52,
+Miners,https://cloudflare.gd/py_v11.exe,de50f5ae2931b7bddd1e1d330a92e1c64babb2b5a5c21e728aba391671a50b45,WARDEN,2026-11-03 06:51,
+Miners,https://cloudflare.gd/pyv6.exe,666ea03c59ff4b9c74308c8b6349fa155f3cb6aa328c572f8e295a5fd8ae92e1,WARDEN,2026-11-04 23:52,
+Miners,cloudflare.gd/pyv6.exe,666ea03c59ff4b9c74308c8b6349fa155f3cb6aa328c572f8e295a5fd8ae92e1,WARDEN,2026-11-04 23:52,b76fe2d549292ed02ffb467e7c82e8405f5391dbda7a28ee0ba4ea03d785117e
+Miners,https://cloudflare.gd/pyversion311.exe,33845c167279edd20f0ab83949010237ce992fa39213146eaf5cdba00ecad432,WARDEN,2026-11-07 15:52,
+Miners,https://cloudflare.gd/pyvs.exe,02b09e545708386533e7cc40073bd3b0d3ca36742b0df06e67a9ad64e6069f1e,WARDEN,2026-11-08 05:52,
+Miners,cloudflare.gd/pyvs.exe,02b09e545708386533e7cc40073bd3b0d3ca36742b0df06e67a9ad64e6069f1e,WARDEN,2026-11-08 05:52,c106b2327d36815a0dda951accf27589cca0b6e66e03ea688cae015a8ab0b74c
+Miners,https://cloudflare.gd/vlc_service.exe,44a28037946bcd03791477bd243752077fd256873132016e449784a5c27eb1a4,Remus + WARDEN,2026-11-09 16:08,
+Other stealers,185.242.3.239/oqqqqoa.mp3,430b69b2268bb1f2f0821c8cf65d648917e1d13fd5c6f945b5830534e1d0e559,ACRStealer,2026-03-07 14:22,72c08e044dd427964bc14339f95838e3d45f51f6a586330c683fbb59ea374b1d
+Other stealers,https://rosebaie.ma/wp-includes/js/jcrop/Jcropgif.exe,24e18512188e3685c1a5909fbcab8f53691834b47b3ce05de527242c48f484fa,Dropper (ACRStealer + Remus),2026-06-04,
+Other stealers,https://muaklekcoop.com/ckfinder/core/js/acr-g1upd-639159296668701809.exe,d1fcd185dd9b18bd39082dd15414d70eec8324171d4583185634204c992a1ef1,Dropper (ACRStealer + Remus),2026-06-10,
+Other stealers,https://muaklekcoop.com/ckfinder/core/js/hilton.exe,d1fcd185dd9b18bd39082dd15414d70eec8324171d4583185634204c992a1ef1,Dropper (ACRStealer + Remus),2026-06-10,
+Other stealers,https://pub-df8fc65cb16a493f9ebe527a9db8c1f6.r2.dev/L2703900.exe,30add75b83a74e078a70e970d8ae2b604cac0d4a06e3e03bd61b9faeba64e5f3,Remus,2026-07-11 23:52,
+Other stealers,pub-df8fc65cb16a493f9ebe527a9db8c1f6.r2.dev/l2703900.exe,30add75b83a74e078a70e970d8ae2b604cac0d4a06e3e03bd61b9faeba64e5f3,Remus,2026-07-11 23:52,b871f50abbd7e06e6dbede78f499c2efc426d7f8ba08943f06e104f82d8ecc0c
+Other stealers,cehamilton.com/when-ill-start-earn-money.exe,5f85e22acb86ebc9031256efb11af9f1eed58621312a0c0bf448fe699e809c92,Remus,2026-07-19 21:52,31cf473bb93abef0760d4992d45bafcd936edb7c26193c175f8491f8ffaef0e0
+Other stealers,https://cehamilton.com/when-ill-start-earn-money.exe,546315806d197b8abeb8cbf024001c993b3ce347650eef8629b1f9b568cb8d86,Remus,2026-07-22 07:52,
+Other stealers,cehamilton.com/when-ill-start-earn-money.exe,546315806d197b8abeb8cbf024001c993b3ce347650eef8629b1f9b568cb8d86,Remus,2026-07-22 07:52,31cf473bb93abef0760d4992d45bafcd936edb7c26193c175f8491f8ffaef0e0
+Other stealers,cehamilton.com/when-ill-start-earn-money.exe,941839c9e6720789cfacbe9993db460b8033a1da421ef3abacd94b75d5c886b3,Remus,2026-07-23 14:52,31cf473bb93abef0760d4992d45bafcd936edb7c26193c175f8491f8ffaef0e0
+Other stealers,https://pub-90177fa65de34e95abc6e25ef90c545b.r2.dev/ALE123.exe,4153db289c9a3de57845890aadeec7951fcf5516fd39f25c6d8c3e42fc21f801,Stealc,2026-08-10 21:52,
+PavinLoader,https://moneysuka.pw/small.cmd,e03dd36f22e24a323f8db11ba3a220786ea14c5617538b5433911e5a6d1f66a3,Lumma + Remus,2026-05-25 21:27,
+PavinLoader,moneysuka.pw/small.cmd,e03dd36f22e24a323f8db11ba3a220786ea14c5617538b5433911e5a6d1f66a3,Lumma + Remus,2026-05-25 21:27,7d4236cb1086869a7f2b1afc96bfcd45e0f9da4970427f57f2ff89e0f533e422
+PavinLoader,https://practisingcertificateprotection.com/Installer_91473f.msi,b007e3f21dc382e21ffdc64e665444bc9494d1d67b82bc7ddf415ba2288af648,Remus,2026-08-24 06:52,
+Other,http://185.102.115.135/Decred.exe,8bbd5525d11b0aeecd5d9bc385c080cf2fd1b4a6aba76caf62b16426a0840ba2,Vorishka,2026-04-29 16:52,
+Other,https://rosebaie.ma/wp-includes/js/jcrop/jqueryJcrop.php,24e18512188e3685c1a5909fbcab8f53691834b47b3ce05de527242c48f484fa,Dropper (ACRStealer + Remus),2026-06-04,
+Other,https://muaklekcoop.com/js/tab-view.exe,0ab83feefb3ea1ba67dd9834bb489ca3c9ad311a49f3afa1e1ba9b72de22ef76,ACRStealer,2026-06-07 13:08,
+Other,https://muaklekcoop.com/ckfinder/core/js/phpjquery.php,d1fcd185dd9b18bd39082dd15414d70eec8324171d4583185634204c992a1ef1,Dropper (ACRStealer + Remus),2026-06-10,
+Other,http://91.92.47.8/CW.exe,ddf8b517a8fed544e1adac815a5d85d4c917717449dd52d1354c03f599f05779,Stealc,2026-08-07 21:52,
+Other,45.86.64.145/23.exe,f29e313be657a7817a885f90eeaee76092203509a5ad802070bd8a5b1a61e346,Stealc,2026-10-11 14:52,affcb98c230ba7e91f97aec2ba67c4935c40e612a048c1645777ba7655d666b9
+Other,85-11-161-51.nip.io/a.exe,1c41f821d13c427d8d1582e1b40717514d618f322d4d2ca8210ae536f03dc4e6,Stealc,2026-11-07 18:52,054902fe480e12498831e773ac34ad18bc46ea513197785ea58d66dc85b47807
+Other,https://176-65-144-113.nip.io/h.exe,44a28037946bcd03791477bd243752077fd256873132016e449784a5c27eb1a4,Remus + WARDEN,2026-11-09 16:08,
+ZigClipper,150.241.64.28/ngajcgvpphh,bfe939c05dae662080547bfe93a97e53ed8b47bb941513aa54b0949acbba545d,ACRStealer,2026-01-29 20:45,8b76d988a0c28ab190737b51ea62ec4b716309a341b35d64283cb3673e08297a
+ZigClipper,www.mediafire.com/file_premium/z6pnbkh9zvoktf7/ngajcgvpphh.pdf/file,bfe939c05dae662080547bfe93a97e53ed8b47bb941513aa54b0949acbba545d,ACRStealer,2026-01-29 20:45,7a949fae047d511f3617f1fbfaffd49dbae92871c6b65ce098e17dd587c9ed62
+ZigClipper,150.241.64.28/panfish,284dd1793cac47661b2c962eef3c6eb4e1d106c0f50fa5f8a7cc4fa0cbab7114,ACRStealer,2026-02-03 10:28,dcc692af7198136d36361885a54743d762a86ef8cc785c09d6d93ac2b21f9744
+ZigClipper,150.241.64.28/panfish,902afe0044bcf4514ecc58143c54a0fb66fd86e78ba5ed79fb73dae68be57ddb,ACRStealer,2026-02-09 03:49,dcc692af7198136d36361885a54743d762a86ef8cc785c09d6d93ac2b21f9744
+ZigClipper,150.241.64.28/panfish,a1a618c6024da65c1f09304c73854dfd51a760507605f1f2b0f94a6bff2c3923,ACRStealer,2026-02-09 09:02,dcc692af7198136d36361885a54743d762a86ef8cc785c09d6d93ac2b21f9744
+ZigClipper,https://dcdivas.com/wp-includes/pomo/Veritaseum.exe,11acea5515c1b6124820eff92e45e6187c2393ba34a05c3ad4b82e58e64e815d,ACRStealer,2026-04-01 11:58,
+ZigClipper,dcdivas.com/wp-includes/pomo/securitypatch.ps1,11acea5515c1b6124820eff92e45e6187c2393ba34a05c3ad4b82e58e64e815d,ACRStealer,2026-04-01 11:58,bf8578b5c7d90be1668df5bc90280617891a5b2f1fa5cc94f04884cddf3e36f8
+ZigClipper,dcdivas.com/wp-includes/pomo/veritaseum.exe,11acea5515c1b6124820eff92e45e6187c2393ba34a05c3ad4b82e58e64e815d,ACRStealer,2026-04-01 11:58,2d5f7e2338ade5ae68dc82758126a60fdcecd36d44d08aded3f92df35fd7bdff
+ZigClipper,dcdivas.com/wp-includes/pomo/feather.exe,a41888572af2c2a229dd1ac33f9d18ec683ae8941fcfd295d253edc52e8ff347,Remus,2026-04-01 20:19,05995356583300d087cb73da34fc9722099c6229325cbe240bf6ba32aac258a5
+ZigClipper,dcdivas.com/wp-includes/pomo/feather.exe,a41888572af2c2a229dd1ac33f9d18ec683ae8941fcfd295d253edc52e8ff347,Remus,2026-04-01 20:19,113a05106b85844a4fcc943e5b06af75bb45c22cec1e6aa30400a13e00dcfc22
+ZigClipper,dcdivas.com/wp-includes/pomo/feather.exe,1713b425157a02715f62c250ab2ca039f02923be43ed8715044a99f9947c7be3,Remus,2026-04-02 21:10,05995356583300d087cb73da34fc9722099c6229325cbe240bf6ba32aac258a5
+ZigClipper,dcdivas.com/wp-includes/pomo/feather.exe,1713b425157a02715f62c250ab2ca039f02923be43ed8715044a99f9947c7be3,Remus,2026-04-02 21:10,113a05106b85844a4fcc943e5b06af75bb45c22cec1e6aa30400a13e00dcfc22
+ZigClipper,https://dcdivas.com/wp-includes/pomo/Feather.exe,fe39618cf95e1aed7487364f17ebc3a727a3c1f8f68722671214bc6252045f61,Remus,2026-04-04 00:35,
+ZigClipper,dcdivas.com/wp-includes/pomo/feather.exe,fe39618cf95e1aed7487364f17ebc3a727a3c1f8f68722671214bc6252045f61,Remus,2026-04-04 00:35,05995356583300d087cb73da34fc9722099c6229325cbe240bf6ba32aac258a5
+ZigClipper,dcdivas.com/wp-includes/pomo/feather.exe,fe39618cf95e1aed7487364f17ebc3a727a3c1f8f68722671214bc6252045f61,Remus,2026-04-04 00:35,113a05106b85844a4fcc943e5b06af75bb45c22cec1e6aa30400a13e00dcfc22
+ZigClipper,64.89.163.230/ventrilo.exe,5a509d88669f780465bc59ad9bd092fc3ab4538b6b2653ad02173f1197c23fd1,Remus,2026-04-16 22:50,8ea0a4e1ebaa2134dbf13284db36b0edf8ffb728c99d3f2ea00e481b64ae84a5
+ZigClipper,dcdivas.com/wp-includes/text/diff/engine/decred.exe,711199755fc55ac8185e64fe03bcc07aade1d449bd30e4bf7b898436d6eb3685,Stealc,2026-04-24 23:13,f82d272a52c56f65d66ac665f3074639b93b61c094d27c75e0c77b9baffe896f
+ZigClipper,http://cronicasdelcentro.com/wp-includes/Text/Diff/Renderer/Decred.exe,30483602b9f632e1192985b58aa0e7f8ee2286daef6c35abd13020779394e918,Vorishka,2026-05-09 14:14,
+ZigClipper,https://www.hippamsas.com/js/vendor/Verge.exe,9d3a41f374b1baf9d9f7c6bef332749ee9eb68b9fefd3ec64311336dcf2e6f3e,Vorishka,2026-05-14 23:58,
+ZigClipper,https://www.hippamsas.com/js/vendor/Verge.exe,d7bfba6f3028a1a63e298711aa89b8829d2404e5707657e01389683284bf42ec,Vorishka,2026-05-18 16:40,
+ZigClipper,https://www.hippamsas.com/js/vendor/Verge.exe,84705a48cd1e868dc45ca6f42d565cf1c2a3c44def8fe25f7f15e5b3962bc5e8,Remus,2026-05-23,
+ZigClipper,https://www.hippamsas.com/js/vendor/Verge.exe,04182538d940c58320e1faefdf6f8645e3270e498f8f41f073959a33e5e22559,Vorishka,2026-05-23,
+ZigClipper,https://www.hippamsas.com/js/vendor/Verge.exe,fa16b64ae95d6492be2074e65a0d6eae3ddb8adb9706f41f1fb0ad71c50aa7ce,Vorishka,2026-05-25 21:24,
+ZigClipper,https://radiosanducito.uy/tmp/Reader_en_install_1780328114797.ps1,5205c3eec591a1a025bd4d9d2d2d98c04b2723f7785a2d0e5382572ddeee6b4e,Remus,2026-06-14,
+ZigClipper,https://cronicasdelcentro.com/wp-includes/Text/Diff/Engine/Thimble.exe,42e2ae31e6fb82b97294ab1ea4c77835eb2c51a8f9d37779dbd6a398b9f6544b,Vorishka,2026-06-22,
+ZigClipper,https://cronicasdelcentro.com/wp-includes/Text/Diff/Engine/Thimble.exe,f3355943d1b279778879cbe6f036bd1b2f86b6e33ef1c4b1f4896a4e540b3593,Vorishka,2026-06-22,
+ZigClipper,https://cronicasdelcentro.com/wp-includes/Text/Diff/Engine/Thimble.exe,abb567030783490103cd3b5b5e075aaf5a4bb35379188fe8389317a5a514a9af,Vorishka,2026-06-22,
+ZigClipper,microlsireqjn.com/nvd_driver_dll.exe,ba52a19f0d5122e39768a35c97a786d7e65360afc1d2422277231cf7d5ba792c,ACRStealer,2026-07-09 17:30,6420ac3e64f07322c43c15a7c77644ed219e396b26afd5e0aef363b0053b2929
+ZigClipper,https://peniclean.com/nvd_driver_dll.exe,a2f29f078ddd41e2544e3750feba5e60c6f70a8a185e1ec960fcf3cadd663d28,ACRStealer,2026-07-10 22:52,
+ZigClipper,peniclean.com/nvd_driver_dll.exe,a2f29f078ddd41e2544e3750feba5e60c6f70a8a185e1ec960fcf3cadd663d28,ACRStealer,2026-07-10 22:52,59eb2fad261dc13a1e9bfab3a57cd51a4841f82787130202ff348bbaf2c6409d
+ZigClipper,https://peowlakjew.com/clean_driver_dll.exe,7ae44ecd94c5e10f560e78539d4dba8b10d2ddcaf551d1321d81f7d97b771d5d,Remus,2026-07-12 09:52,
+ZigClipper,peowlakjew.com/clean_driver_dll.exe,7ae44ecd94c5e10f560e78539d4dba8b10d2ddcaf551d1321d81f7d97b771d5d,Remus,2026-07-12 09:52,c1d77fd1e31a3470a9b59ec148fd295dcd630fd24fda16f7460ec67eaf0f1c6a
+ZigClipper,gigappyworld.com/qwe-23wq-e.exe,d9824b3a6894de0606a03a23417f1c7e780ee0b5655f724dbfa455601e13eb8e,Remus,2026-07-13 19:52,352944118ad77aea5df1707fbbb541ae7b47421f05f148512d074a108097d0a8
+ZigClipper,http://64.89.160.71/sw.exe,966365f729aadfc95f0450a1a605422b63d7fc2628310108e26054ed04fbf03b,Remus,2026-07-15 18:52,
+ZigClipper,64.89.160.71/sw.exe,966365f729aadfc95f0450a1a605422b63d7fc2628310108e26054ed04fbf03b,Remus,2026-07-15 18:52,6255c929598a53f17d69f1ec7513e7299fe634f36647553f8443e1176c9cd89f
+ZigClipper,https://heroestales.com/1.exe,5043c52418d1e8c7e0ef50572965de2900e4bb092c88d15f6cbebe45f830bdc8,Remus,2026-07-28 05:52,
+ZigClipper,https://heroestales.com/1.exe,baf71232724f96eeac468eb71dba5e5af62cebdac9a3aa181ce234d8bdb2a748,Remus,2026-07-28 11:52,
+ZigClipper,https://hindustanagency.com/3.exe,5459c708a6b6a6bfbbc7e28b668fcbb1a18138abb758244fa15d74d3216dfa3a,Remus,2026-07-29 18:52,
+ZigClipper,https://hindustanagency.com/3.exe,49b46e61efe06551f1d58edf4b33d275f32aab64978a826d4620f5340ac6fc2a,Remus,2026-07-30 16:52,
+ZigClipper,https://hindustanagency.com/3.exe,f67a176503343855c88d9aac1217277ee4e2badc5e56fe403e56ca30e144b266,Remus,2026-07-31 13:52,
+ZigClipper,https://hindustanagency.com/3.exe,e6d68f489e840cfd04b764b40adf3d41820d0c9d979d7af21edddc8295aaf1e2,Remus,2026-08-01 10:52,
+ZigClipper,https://hindustanagency.com/3.exe,c703f7c8a9719198f450e6e9f91df340f810a197ef44a24926212c18d70abc8a,Remus,2026-08-01 14:52,
+ZigClipper,https://wantsellonline.com/1.exe,077480d961420c8b53b68059ce2493a1318756c7f9b93e2242020740f98afe20,Remus,2026-08-02 07:52,
+ZigClipper,https://cim-kolea.com/3.exe,129917ed452c3eb6c19552d38ab4d2b4a741c35d8da76dd9b0313b868ef54c08,Remus,2026-08-03 05:52,
+ZigClipper,muaklekcoop.com/js/quis.exe,5c113804b804fb934afe84965e69a2bd912cef31203b2e4f367d8986b8783c93,Stealc,2026-08-06 16:52,9bb943340f1b6bf6cff15334ab9b0ab32740455f50f76a779f1735445cb521ae
+ZigClipper,https://muaklekcoop.com/js/quis.exe,2f029858b8ecca8fb6c156eb2d046a2463e8b67d356c1003e5567339681a71be,Remus,2026-08-06 20:52,
+ZigClipper,muaklekcoop.com/js/quis.exe,2f029858b8ecca8fb6c156eb2d046a2463e8b67d356c1003e5567339681a71be,Remus,2026-08-06 20:52,9bb943340f1b6bf6cff15334ab9b0ab32740455f50f76a779f1735445cb521ae
+ZigClipper,http://91.92.47.8/quis.exe,ddf8b517a8fed544e1adac815a5d85d4c917717449dd52d1354c03f599f05779,Stealc,2026-08-07 21:52,
+ZigClipper,https://kupunasvolpiano.com/g/static/s/cinzel/v23/Taskforce.exe,aea585dd6cf7e15867a826ef0c22aca50b6ef3563372682b7c6530b2d51b39c0,WARDEN,2026-09-18 21:52,
+ZigClipper,https://kupunasvolpiano.com/g/static/s/cinzel/v23/Taskforce.exe,29e495cf1a1ad3f7f684860570bb28dea9355e76923ed2d897de00cd28030725,WARDEN,2026-09-20 08:52,
+ZigClipper,https://kupunasvolpiano.com/g/static/s/cinzel/v23/Taskforce.exe,e11ed03f36abf2caa2a89ede0f2e3e909aad4177fa474565e0177b922ef7fd9c,WARDEN,2026-09-21 07:52,
+CountLoader,titanwall.vg (DNS in Triage),721e28946f79f65e9722d27fdb6fb384a3fb747c82b4c8c2f9dffc0fdc6c0a49,Remus,2026-08-10 17:52,
+CountLoader,titanwall.vg (DNS in Triage),ebebc96e841a785c39d0553a9ed6947cf6a801c09a531840c5ee72f4852aca84,Remus,2026-08-11 21:27,
+PavinLoader,https://funneldiy.com/Installer_c2cea6.msi (VT contacted URL; PavinLoader by naming),480f2ddeaa596166f6a4a4334f797915f04c99fe233d51cc43b9b79a52464980,Remus,2026-08-17 08:52,
+PavinLoader,https://funneldiy.com/Installer_c2cea6.msi (VT contacted URL; PavinLoader by naming),4abbb9cb37b34ec498078496f17a7821b8271ae2e01f63e773a1feac994cd0f4,Remus,2026-08-17 21:52,
+PavinLoader,https://funneldiy.com/Installer_c2cea6.msi (VT contacted URL; PavinLoader by naming),a2797646777e379eb72fdd6f81ed1988216e191d7cee04e5b022d77d796886ea,Remus,2026-08-18 08:52,
+PavinLoader,https://funneldiy.com/Installer_c2cea6.msi (VT contacted URL; PavinLoader by naming),d3840bcd452fbd7df0083393d79e5848192231195a7242a018c0b8a991e3d3f8,Remus,2026-08-19 13:52,
+PavinLoader,https://funneldiy.com/Installer_c2cea6.msi (VT contacted URL; PavinLoader by naming),27b521e776ee083bfdadc58df6ea8220acb7b0c94340124a00b0c3783ab050af,Remus,2026-08-21,
