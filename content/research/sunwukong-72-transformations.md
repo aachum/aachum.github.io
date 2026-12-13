@@ -8,7 +8,7 @@ dataCutoff: 2026-11-10
 author: "Izan Pérez Perpén (aachum)"
 reportType: "Threat Intelligence Report"
 tlp: "clear"
-images: ["images/sunwukong/cover.jpg"]
+images: ["images/sunwukong/card.png"]
 cover:
   image: "images/sunwukong/cover.jpg"
   alt: "Silhouette of the Monkey King dissolving into files and network nodes, his glowing tail left behind"
