@@ -4,9 +4,3 @@
   <ul>{{ range . }}<li>{{ . | markdownify }}</li>{{ end }}</ul>
 </section>
 {{- end }}
-{{- with .Params.downloads }}
-<section class="downloads">
-  <div class="box-title">Downloads</div>
-  <ul>{{ range . }}<li><a href="{{ strings.TrimPrefix "/" .file | relURL }}" download>{{ .name }}</a><span class="fmt">{{ .fmt }}</span></li>{{ end }}</ul>
-</section>
-{{- end }}

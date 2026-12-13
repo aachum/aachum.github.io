@@ -101,3 +101,16 @@ a { color: var(--accent); }
 .entry-footer { color: var(--secondary); }
 .footer, .footer a { color: var(--secondary); }
 .post-content .chart figcaption, .post-content .chart figcaption * { font-weight: 400 !important; font-size: 15px; color: var(--secondary); }
+
+/* ---- Breathing room ---- */
+:root { --content-gap: 26px; }
+.post-content { line-height: 1.75; }
+.post-content p, .post-content ul, .post-content ol { margin-bottom: 1.35em; }
+.post-content h2 { margin-top: 72px; margin-bottom: 24px; }
+.post-content h3 { margin-top: 44px; margin-bottom: 16px; }
+.post-content figure, .post-content .chart, .post-content table, .post-content .callout { margin-top: 36px; margin-bottom: 36px; }
+.post-header { margin-bottom: 36px; }
+.entry-cover { margin: 0 0 36px; }
+.entry-cover img { border-radius: var(--radius); border: 1px solid var(--border); }
+.keyfindings { margin-bottom: 32px; }
+.toc { margin-bottom: 44px; }

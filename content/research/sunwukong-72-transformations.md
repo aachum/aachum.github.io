@@ -8,7 +8,11 @@ dataCutoff: 2026-11-10
 author: "Izan Pérez Perpén (aachum)"
 reportType: "Threat Intelligence Report"
 tlp: "clear"
-images: ["images/sunwukong/card.png"]
+images: ["images/sunwukong/cover.jpg"]
+cover:
+  image: "images/sunwukong/cover.jpg"
+  alt: "Silhouette of the Monkey King dissolving into files and network nodes, his glowing tail left behind"
+  relative: false
 tags: [sunwukong, offloader, ppi, infostealer, remus, warden, stealc, acrstealer, lumma, vorishka]
 keyFindings:
   - "SunWukong is a small actor that buys OffLoader installs and uses them to push stealers for a rotating pool of traffer teams."
@@ -22,8 +26,6 @@ downloads:
   - {name: "Second stages", file: "/iocs/sunwukong/sunwukong_second_stages.csv", fmt: "CSV"}
   - {name: "Full bundle", file: "/iocs/sunwukong/sunwukong.stix2.json", fmt: "STIX 2.1"}
 ---
-
-{{< callout title="Transparency note" >}}The research, findings and conclusions are my own. AI assisted with parsing and analysing the data and results of the earlier investigation, drafting and editing parts of the text under my direction, and making the diagrams, charts and other graphics. The article was written and published on 12 December 2026. The data stops on 10 November 2026, so the dates and figures reflect that cut-off.{{< /callout >}}
 
 In *Journey to the West*, Sun Wukong, the Monkey King, knows 72 transformations. He turns himself into a tree, a bird, a temple or a fly, among other transformations, but he always gives himself away somehow (usually his tail). The actor this post talks about does the same: over eleven months it has delivered Lumma, ACRStealer, Remus, Vorishka, Stealc and WARDEN, and it never managed to hide its tail. I managed to easily track it because of the same delivery method being used every single time, the same kind of throwaway domains and the same filenames sticking out of every OffLoader install.
 
@@ -189,6 +191,8 @@ Highlights below. The full lists are in three CSV files and a STIX 2.1 bundle in
 - Factory-v3 imphash `d42595b695fc008ef2c56aabd8efd68e`
 
 **Full lists:** {{< file "iocs/sunwukong/sunwukong_network_iocs.csv" >}} (272 network IOCs with type, family, first and last seen, and confidence) and {{< file "iocs/sunwukong/sunwukong_payloads.csv" >}} (303 payload hashes with first seen, family and source), plus {{< file "iocs/sunwukong/sunwukong_second_stages.csv" >}} (each second-stage download URL with the stream payload that fetched it). The same data is in {{< file "iocs/sunwukong/sunwukong.stix2.json" >}}, a STIX 2.1 bundle ready to import into MISP, OpenCTI or any TIP, with SunWukong as an intrusion set, each family as malware and every indicator linked to them with its confidence. All Remus C2s in them are shared Remus infrastructure: their confidence only says they were seen in the stream, not that they belong to SunWukong or to one team.
+
+{{< callout title="Transparency note" >}}The research, findings and conclusions are my own. AI assisted with parsing and analysing the data and results of the earlier investigation, drafting and editing parts of the text under my direction, and making the diagrams, charts and other graphics. The article was written and published on 12 December 2026. The data stops on 10 November 2026, so the dates and figures reflect that cut-off.{{< /callout >}}
 
 ## References
 
