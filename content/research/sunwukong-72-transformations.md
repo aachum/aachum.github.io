@@ -3,7 +3,7 @@ title: "SunWukong and the 72 Transformations"
 description: "Eleven months of stealers delivered through the OffLoader pay-per-install network by a single offer: who SunWukong is, what it delivered and where it likely comes from."
 summary: "Eleven months of stealers delivered through the OffLoader pay-per-install network by a single offer: who SunWukong is, what it delivered and where it likely comes from."
 date: 2026-12-13
-draft: true
+draft: false
 dataCutoff: 2026-11-10
 author: "Izan Pérez Perpén (aachum)"
 reportType: "Threat Intelligence Report"
