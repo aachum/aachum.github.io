@@ -1,6 +1,6 @@
 {
     "type": "bundle",
-    "id": "bundle--b1b8fa36-c0ae-4811-99b6-08ea674d9827",
+    "id": "bundle--14e7db22-6193-4413-a4c4-ae97a61717e0",
     "objects": [
         {
             "type": "identity",
@@ -30300,6 +30300,12 @@
                 "relationship--7e8f7d57-7403-4f4f-8b4d-477d60ec0383",
                 "relationship--5e2db32d-3c8c-4c90-8770-b83de266b032",
                 "relationship--e4dd8ac3-ebe5-4327-a9c7-b4f6f6162f81"
+            ],
+            "external_references": [
+                {
+                    "source_name": "aachum",
+                    "url": "https://aachum.github.io/research/sunwukong-72-transformations/"
+                }
             ]
         }
     ]

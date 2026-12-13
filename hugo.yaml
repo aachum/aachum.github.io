@@ -1,4 +1,4 @@
-baseURL: "https://aachum.github.io/website/"
+baseURL: "https://aachum.github.io/"
 title: "aachum"
 locale: "en-US"
 theme: "PaperMod"
