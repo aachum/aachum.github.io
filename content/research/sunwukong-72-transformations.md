@@ -27,6 +27,8 @@ downloads:
   - {name: "Full bundle", file: "/iocs/sunwukong/sunwukong.stix2.json", fmt: "STIX 2.1"}
 ---
 
+{{< callout title="Update, 15 December 2026" >}}OffLoader seems to be shutting down. The SunWukong offer disappeared on 14 December, and for a day only a browser hijacker showed up, on and off. As of 15 December the C2 servers still answer but serve no offers at all. The distribution traffic now appears to go to [SessionGate](https://research.checkpoint.com/2026/impersonation-click-hijacking-and-tds-inside-a-malware-distribution-ecosystem/). I'm checking whether SunWukong moved with it.{{< /callout >}}
+
 {{< callout title="Transparency note" >}}The research, findings and conclusions are my own. AI assisted with parsing and analysing the data and results of the earlier investigation, drafting and editing parts of the text under my direction, and making the diagrams, charts and other graphics. The article was written and published on 12 December 2026. The data stops on 10 November 2026, so the dates and figures reflect that cut-off.{{< /callout >}}
 
 In *Journey to the West*, Sun Wukong, the Monkey King, knows 72 transformations. He turns himself into a tree, a bird, a temple or a fly, among other transformations, but he always gives himself away somehow (usually his tail). The actor this post talks about does the same: over eleven months it has delivered Lumma, ACRStealer, Remus, Vorishka, Stealc and WARDEN, and it never managed to hide its tail. I managed to easily track it because of the same delivery method being used every single time, the same kind of throwaway domains and the same filenames sticking out of every OffLoader install.
@@ -50,7 +52,7 @@ Some offers are "honest" about what they are. Proxyware, browser hijackers and r
 
 ## Meet SunWukong
 
-Out of all the OffLoader offers, one stands out because it is lazy in a very consistent way. The installer downloads one executable from a small website (two in most slots since July), and the names barely change: `dondino.exe`, `sunwukong.exe`, `sunwukongs.exe`, `QuickFetch.exe` + `bhatta.exe`, `secondfast.exe`, `Firstrunner.exe` + `SecondRunner.exe`, `newisbest.exe` + `OurNew.exe`. The file behind the name changes every few hours.
+Out of all the OffLoader offers, one stands out because it is lazy in a very consistent way. The installer downloads one executable from a small website (two in most slots since July), and the filenames barely change. The file behind the name changes every few hours.
 
 The name SunWukong comes from the actor's own use of it: the first payloads were served from `sunwukongs[.]com/sunwukong.exe`, and for the next five months from `plasteredplayn[.]com/sunwukongs.exe`.
 
@@ -106,9 +108,9 @@ Some stealers in the stream download a second payload once they are in. To see w
 
 {{< chart src="/images/sunwukong/second-stages.png" alt="Second stages fetched by stream payloads" caption="Second stages fetched by stream payloads, matched by download URL in Triage and VirusTotal traffic." >}}
 
-**ZigClipper/AnimateClipper.** A clipper written in Zig, served from 24 different URLs on compromised WordPress sites, throwaway domains, bare IPs and MediaFire, and often named after crypto projects. Remus, Vorishka and ACRStealer downloaded it most, between January and September.
+**ZigClipper/AnimateClipper.** A clipper written in Zig, served from 24 different URLs on compromised WordPress sites, throwaway domains, bare IPs and MediaFire. Remus, Vorishka and ACRStealer downloaded it most, between January and September.
 
-**Miners.** At least half are CorvusMiner, which gets its config from Pastebin or GitHub and reports to a panel through the endpoint `/api/miners/submit`. Their domains impersonate brands: `filezilla[.]cc`, `cloudflare[.]gd`, `cartkee[.]cc`. Almost all of them were downloaded by WARDEN builds between September and November.
+**Miners.** At least half are CorvusMiner, an open-source miner that was published on GitHub. It gets its config from Pastebin or GitHub and reports to a panel through the endpoint `/api/miners/submit`. Their domains impersonate brands: `filezilla[.]cc`, `cloudflare[.]gd`, `cartkee[.]cc`. Almost all of them were downloaded by WARDEN builds between September and November.
 
 **Other stealers.** Other builds of Remus, ACRStealer and Stealc, hosted on compromised sites, Cloudflare R2 and Dropbox between March and August. Two of them are Stealc packed with AsgardProtector (C2 `31.77.228.40`).
 
